@@ -1133,7 +1133,7 @@
       "https_clone_url": "https://github.com/mt-mods/moretrees.git",
       "ssh_clone_url": "git@github.com:mt-mods/moretrees.git",
       "issues_url": "https://github.com/mt-mods/moretrees/issues",
-      "open_issues": 12,
+      "open_issues": 9,
       "stars": 9,
       "forks": 15,
       "zip_url": "https://github.com/mt-mods/moretrees/archive/refs/heads/master/moretrees.zip",
@@ -1247,5 +1247,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-11-28T12:59:05Z"
+  "now": "2026-11-28T20:55:01Z"
 }
