@@ -11,6 +11,24 @@
   </image>
 
   <item>
+    <title>Block League (Gitlab)</title>
+    <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/block_league</link>
+    <guid>https://gitlab.com/zughy-friends-minetest/block_league</guid>
+    <author>zughy-friends-minetest</author>
+    <description><![CDATA[
+      <img src="https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1796222906" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>zughy-friends-minetest</strong><br>
+      S4 League inspired shooter minigame for Luanti<br>
+      License: Unknown<br>
+      <a href="https://gitlab.com/zughy-friends-minetest/block_league/-/archive/master/block_league.zip">Download ZIP</a><br>
+      <img src="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" width="150" height="150" />
+    <enclosure url="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" type="image/png" />
+    <pubDate>2026-12-02T14:48:26.409Z</pubDate>
+  </item>
+  <item>
     <title>Hub (Gitlab)</title>
     <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/hub</link>
     <guid>https://gitlab.com/zughy-friends-minetest/hub</guid>
@@ -52,7 +70,7 @@
     <guid>https://gitlab.com/Mish7913/natural_habitat</guid>
     <author>Mish7913</author>
     <description><![CDATA[
-      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1795813320" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796204574" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
       <strong>Mish7913</strong><br>
       Mod for &quot;Minetest Game&quot; and &quot;MineClonia&quot;.<br>
       License: Unknown<br>
@@ -70,7 +88,7 @@
     <guid>https://gitlab.com/Mish7913/craftoplus</guid>
     <author>Mish7913</author>
     <description><![CDATA[
-      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1795813320" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796204574" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
       <strong>Mish7913</strong><br>
       Mod for Luanti games.<br>
       License: Unknown<br>
@@ -88,7 +106,7 @@
     <guid>https://gitlab.com/Mish7913/m7a</guid>
     <author>Mish7913</author>
     <description><![CDATA[
-      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1795813320" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796204574" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
       <strong>Mish7913</strong><br>
       API for Lianti Game<br>
       License: Unknown<br>
@@ -153,24 +171,6 @@
     <media:thumbnail url="https://raw.githubusercontent.com/GapABB/GoreBox-URL-API/URL-API/screenshot.png" width="150" height="150" />
     <enclosure url="https://raw.githubusercontent.com/GapABB/GoreBox-URL-API/URL-API/screenshot.png" type="image/png" />
     <pubDate>2026-11-18T18:38:26Z</pubDate>
-  </item>
-  <item>
-    <title>Block League (Gitlab)</title>
-    <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/block_league</link>
-    <guid>https://gitlab.com/zughy-friends-minetest/block_league</guid>
-    <author>zughy-friends-minetest</author>
-    <description><![CDATA[
-      <img src="https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1794762663" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>zughy-friends-minetest</strong><br>
-      S4 League inspired shooter minigame for Luanti<br>
-      License: Unknown<br>
-      <a href="https://gitlab.com/zughy-friends-minetest/block_league/-/archive/master/block_league.zip">Download ZIP</a><br>
-      <img src="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" width="150" height="150" />
-    <enclosure url="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" type="image/png" />
-    <pubDate>2026-11-15T16:31:13.250Z</pubDate>
   </item>
   <item>
     <title>panel_lib (Gitlab)</title>
@@ -443,40 +443,22 @@
     <pubDate>2026-10-26T12:50:52Z</pubDate>
   </item>
   <item>
-    <title>luanti_utils (Github)</title>
-    <link>https://bas080.github.io/luanti_mods/#bas080/luanti_utils</link>
-    <guid>https://github.com/bas080/luanti_utils</guid>
-    <author>bas080</author>
+    <title>circuits (Github)</title>
+    <link>https://bas080.github.io/luanti_mods/#mt-mods/circuits</link>
+    <guid>https://github.com/mt-mods/circuits</guid>
+    <author>mt-mods</author>
     <description><![CDATA[
-      <img src="https://avatars.githubusercontent.com/u/1840380?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>bas080</strong><br>
-      High level Luanti lua modding utilities that will bring your mods to the next level.<br>
-      License: GNU Lesser General Public License v2.1<br>
-      <a href="https://github.com/bas080/luanti_utils/archive/refs/heads/master/luanti_utils.zip">Download ZIP</a><br>
-      <img src="https://raw.githubusercontent.com/bas080/luanti_utils/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+      <img src="https://avatars.githubusercontent.com/u/58391373?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>mt-mods</strong><br>
+      Simple circuitry modpack for Luanti<br>
+      License: Other<br>
+      <a href="https://github.com/mt-mods/circuits/archive/refs/heads/master/circuits.zip">Download ZIP</a><br>
+      <img src="https://raw.githubusercontent.com/mt-mods/circuits/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
     ]]></description>
 
-    <media:thumbnail url="https://raw.githubusercontent.com/bas080/luanti_utils/master/screenshot.png" width="150" height="150" />
-    <enclosure url="https://raw.githubusercontent.com/bas080/luanti_utils/master/screenshot.png" type="image/png" />
-    <pubDate>2026-10-26T11:20:57Z</pubDate>
-  </item>
-  <item>
-    <title>framedglass (Github)</title>
-    <link>https://bas080.github.io/luanti_mods/#minetest-mods/framedglass</link>
-    <guid>https://github.com/minetest-mods/framedglass</guid>
-    <author>minetest-mods</author>
-    <description><![CDATA[
-      <img src="https://avatars.githubusercontent.com/u/16545761?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>minetest-mods</strong><br>
-      Framed glass mod for Minetest 0.4.7+<br>
-      License: Unknown<br>
-      <a href="https://github.com/minetest-mods/framedglass/archive/refs/heads/master/framedglass.zip">Download ZIP</a><br>
-      <img src="https://raw.githubusercontent.com/minetest-mods/framedglass/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://raw.githubusercontent.com/minetest-mods/framedglass/master/screenshot.png" width="150" height="150" />
-    <enclosure url="https://raw.githubusercontent.com/minetest-mods/framedglass/master/screenshot.png" type="image/png" />
-    <pubDate>2026-10-25T07:12:18Z</pubDate>
+    <media:thumbnail url="https://raw.githubusercontent.com/mt-mods/circuits/master/screenshot.png" width="150" height="150" />
+    <enclosure url="https://raw.githubusercontent.com/mt-mods/circuits/master/screenshot.png" type="image/png" />
+    <pubDate>2026-10-11T23:26:17Z</pubDate>
   </item>
   <item>
     <title>Soothing 32 (Gitlab)</title>
@@ -675,6 +657,24 @@
     <media:thumbnail url="https://raw.githubusercontent.com/mt-mods/moretrees/master/screenshot.png" width="150" height="150" />
     <enclosure url="https://raw.githubusercontent.com/mt-mods/moretrees/master/screenshot.png" type="image/png" />
     <pubDate>2026-08-30T04:50:34Z</pubDate>
+  </item>
+  <item>
+    <title>ehlphabet (Github)</title>
+    <link>https://bas080.github.io/luanti_mods/#mt-mods/ehlphabet</link>
+    <guid>https://github.com/mt-mods/ehlphabet</guid>
+    <author>mt-mods</author>
+    <description><![CDATA[
+      <img src="https://avatars.githubusercontent.com/u/58391373?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>mt-mods</strong><br>
+      Fork of https:&#x2F;&#x2F;git.bananach.space&#x2F;ehlphabet.git<br>
+      License: Do What The F*ck You Want To Public License<br>
+      <a href="https://github.com/mt-mods/ehlphabet/archive/refs/heads/master/ehlphabet.zip">Download ZIP</a><br>
+      <img src="https://raw.githubusercontent.com/mt-mods/ehlphabet/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://raw.githubusercontent.com/mt-mods/ehlphabet/master/screenshot.png" width="150" height="150" />
+    <enclosure url="https://raw.githubusercontent.com/mt-mods/ehlphabet/master/screenshot.png" type="image/png" />
+    <pubDate>2026-08-25T19:45:17Z</pubDate>
   </item>
   <item>
     <title>Classy (Gitlab)</title>

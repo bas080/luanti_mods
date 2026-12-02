@@ -2,6 +2,36 @@
   "items": [
     {
       "hosted_on": "Gitlab",
+      "full_name": "zughy-friends-minetest/block_league",
+      "author": "zughy-friends-minetest",
+      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1796222906",
+      "website": "",
+      "repo_name": "Block League",
+      "html_url": "https://gitlab.com/zughy-friends-minetest/block_league",
+      "https_clone_url": "https://gitlab.com/zughy-friends-minetest/block_league.git",
+      "ssh_clone_url": "git@gitlab.com:zughy-friends-minetest/block_league.git",
+      "issues_url": "https://gitlab.com/zughy-friends-minetest/block_league/-/issues",
+      "open_issues": 0,
+      "stars": 1,
+      "forks": 11,
+      "zip_url": "https://gitlab.com/zughy-friends-minetest/block_league/-/archive/master/block_league.zip",
+      "readme_url": "https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/README.md",
+      "description": "S4 League inspired shooter minigame for Luanti",
+      "default_branch": "master",
+      "updated_at": "2026-12-02T14:48:26.409Z",
+      "license": {
+        "name": "Unknown"
+      },
+      "topics": [
+        "First Person Shooter",
+        "Luanti",
+        "minigame"
+      ],
+      "image_raw": "https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png",
+      "has_stats": true
+    },
+    {
+      "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/hub",
       "author": "zughy-friends-minetest",
       "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/18819243/hub.png?v=1795993470",
@@ -64,7 +94,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/natural_habitat",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1795813320",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796204574",
       "website": "",
       "repo_name": "Natural Habitat",
       "html_url": "https://gitlab.com/Mish7913/natural_habitat",
@@ -94,7 +124,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/craftoplus",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1795813320",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796204574",
       "website": "",
       "repo_name": "CraftoPlus",
       "html_url": "https://gitlab.com/Mish7913/craftoplus",
@@ -124,7 +154,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/m7a",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1795813320",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796204574",
       "website": "",
       "repo_name": "m7a",
       "html_url": "https://gitlab.com/Mish7913/m7a",
@@ -255,36 +285,6 @@
       ],
       "image_raw": "https://raw.githubusercontent.com/GapABB/GoreBox-URL-API/URL-API/screenshot.png",
       "readme_url": "https://raw.githubusercontent.com/GapABB/GoreBox-URL-API/URL-API/README.md",
-      "has_stats": true
-    },
-    {
-      "hosted_on": "Gitlab",
-      "full_name": "zughy-friends-minetest/block_league",
-      "author": "zughy-friends-minetest",
-      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1794762663",
-      "website": "",
-      "repo_name": "Block League",
-      "html_url": "https://gitlab.com/zughy-friends-minetest/block_league",
-      "https_clone_url": "https://gitlab.com/zughy-friends-minetest/block_league.git",
-      "ssh_clone_url": "git@gitlab.com:zughy-friends-minetest/block_league.git",
-      "issues_url": "https://gitlab.com/zughy-friends-minetest/block_league/-/issues",
-      "open_issues": 0,
-      "stars": 1,
-      "forks": 11,
-      "zip_url": "https://gitlab.com/zughy-friends-minetest/block_league/-/archive/master/block_league.zip",
-      "readme_url": "https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/README.md",
-      "description": "S4 League inspired shooter minigame for Luanti",
-      "default_branch": "master",
-      "updated_at": "2026-11-15T16:31:13.250Z",
-      "license": {
-        "name": "Unknown"
-      },
-      "topics": [
-        "First Person Shooter",
-        "Luanti",
-        "minigame"
-      ],
-      "image_raw": "https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png",
       "has_stats": true
     },
     {
@@ -758,63 +758,35 @@
     },
     {
       "hosted_on": "Github",
-      "full_name": "bas080/luanti_utils",
-      "author": "bas080",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1840380?v=4",
-      "website": "https://bas080.github.io/luanti_utils/",
-      "repo_name": "luanti_utils",
-      "html_url": "https://github.com/bas080/luanti_utils",
-      "https_clone_url": "https://github.com/bas080/luanti_utils.git",
-      "ssh_clone_url": "git@github.com:bas080/luanti_utils.git",
-      "issues_url": "https://github.com/bas080/luanti_utils/issues",
-      "open_issues": 3,
+      "full_name": "mt-mods/circuits",
+      "author": "mt-mods",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
+      "website": "",
+      "repo_name": "circuits",
+      "html_url": "https://github.com/mt-mods/circuits",
+      "https_clone_url": "https://github.com/mt-mods/circuits.git",
+      "ssh_clone_url": "git@github.com:mt-mods/circuits.git",
+      "issues_url": "https://github.com/mt-mods/circuits/issues",
+      "open_issues": 0,
       "stars": 1,
       "forks": 0,
-      "zip_url": "https://github.com/bas080/luanti_utils/archive/refs/heads/master/luanti_utils.zip",
-      "description": "High level Luanti lua modding utilities that will bring your mods to the next level.",
+      "zip_url": "https://github.com/mt-mods/circuits/archive/refs/heads/master/circuits.zip",
+      "description": "Simple circuitry modpack for Luanti",
       "default_branch": "master",
-      "updated_at": "2026-10-26T11:20:57Z",
+      "updated_at": "2026-10-11T23:26:17Z",
       "license": {
-        "name": "GNU Lesser General Public License v2.1"
+        "name": "Other"
       },
       "topics": [
+        "lua",
         "luanti-mod",
-        "utility-library"
+        "luanti-modpack",
+        "minetest",
+        "minetest-mod",
+        "minetest-modpack"
       ],
-      "image_raw": "https://raw.githubusercontent.com/bas080/luanti_utils/master/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/bas080/luanti_utils/master/README.md",
-      "has_stats": true
-    },
-    {
-      "hosted_on": "Github",
-      "full_name": "minetest-mods/framedglass",
-      "author": "minetest-mods",
-      "avatar_url": "https://avatars.githubusercontent.com/u/16545761?v=4",
-      "website": "https://content.luanti.org/packages/RealBadAngel/framedglass/",
-      "repo_name": "framedglass",
-      "html_url": "https://github.com/minetest-mods/framedglass",
-      "https_clone_url": "https://github.com/minetest-mods/framedglass.git",
-      "ssh_clone_url": "git@github.com:minetest-mods/framedglass.git",
-      "issues_url": "https://github.com/minetest-mods/framedglass/issues",
-      "open_issues": 1,
-      "stars": 3,
-      "forks": 8,
-      "zip_url": "https://github.com/minetest-mods/framedglass/archive/refs/heads/master/framedglass.zip",
-      "description": "Framed glass mod for Minetest 0.4.7+",
-      "default_branch": "master",
-      "updated_at": "2026-10-25T07:12:18Z",
-      "license": {
-        "name": "Unknown"
-      },
-      "topics": [
-        "blocks",
-        "content",
-        "glass",
-        "luanti-mod",
-        "minetest-mod"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/minetest-mods/framedglass/master/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/minetest-mods/framedglass/master/README.md",
+      "image_raw": "https://raw.githubusercontent.com/mt-mods/circuits/master/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/mt-mods/circuits/master/README.md",
       "has_stats": true
     },
     {
@@ -1150,6 +1122,37 @@
       "has_stats": true
     },
     {
+      "hosted_on": "Github",
+      "full_name": "mt-mods/ehlphabet",
+      "author": "mt-mods",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
+      "website": "",
+      "repo_name": "ehlphabet",
+      "html_url": "https://github.com/mt-mods/ehlphabet",
+      "https_clone_url": "https://github.com/mt-mods/ehlphabet.git",
+      "ssh_clone_url": "git@github.com:mt-mods/ehlphabet.git",
+      "issues_url": "https://github.com/mt-mods/ehlphabet/issues",
+      "open_issues": 1,
+      "stars": 1,
+      "forks": 2,
+      "zip_url": "https://github.com/mt-mods/ehlphabet/archive/refs/heads/master/ehlphabet.zip",
+      "description": "Fork of https://git.bananach.space/ehlphabet.git",
+      "default_branch": "master",
+      "updated_at": "2026-08-25T19:45:17Z",
+      "license": {
+        "name": "Do What The F*ck You Want To Public License"
+      },
+      "topics": [
+        "luanti",
+        "luanti-mod",
+        "minetest",
+        "minetest-mod"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/mt-mods/ehlphabet/master/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/mt-mods/ehlphabet/master/README.md",
+      "has_stats": true
+    },
+    {
       "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/classy",
       "author": "zughy-friends-minetest",
@@ -1245,5 +1248,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-01T19:16:14Z"
+  "now": "2026-12-02T16:05:43Z"
 }
