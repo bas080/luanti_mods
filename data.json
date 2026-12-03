@@ -4,7 +4,7 @@
       "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/block_league",
       "author": "zughy-friends-minetest",
-      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1796222906",
+      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1796305964",
       "website": "",
       "repo_name": "Block League",
       "html_url": "https://gitlab.com/zughy-friends-minetest/block_league",
@@ -18,7 +18,7 @@
       "readme_url": "https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/README.md",
       "description": "S4 League inspired shooter minigame for Luanti",
       "default_branch": "master",
-      "updated_at": "2026-12-02T14:48:26.409Z",
+      "updated_at": "2026-12-03T13:52:44.933Z",
       "license": {
         "name": "Unknown"
       },
@@ -640,7 +640,7 @@
       "https_clone_url": "https://github.com/minetest-mods/digtron.git",
       "ssh_clone_url": "git@github.com:minetest-mods/digtron.git",
       "issues_url": "https://github.com/minetest-mods/digtron/issues",
-      "open_issues": 31,
+      "open_issues": 32,
       "stars": 23,
       "forks": 37,
       "zip_url": "https://github.com/minetest-mods/digtron/archive/refs/heads/master/digtron.zip",
@@ -1103,9 +1103,9 @@
       "https_clone_url": "https://github.com/mt-mods/moretrees.git",
       "ssh_clone_url": "git@github.com:mt-mods/moretrees.git",
       "issues_url": "https://github.com/mt-mods/moretrees/issues",
-      "open_issues": 9,
+      "open_issues": 8,
       "stars": 9,
-      "forks": 15,
+      "forks": 16,
       "zip_url": "https://github.com/mt-mods/moretrees/archive/refs/heads/master/moretrees.zip",
       "description": "",
       "default_branch": "master",
@@ -1248,5 +1248,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-02T16:05:43Z"
+  "now": "2026-12-03T18:09:05Z"
 }
