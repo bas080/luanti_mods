@@ -4,7 +4,7 @@
       "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/block_league",
       "author": "zughy-friends-minetest",
-      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1796305964",
+      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1796337655",
       "website": "",
       "repo_name": "Block League",
       "html_url": "https://gitlab.com/zughy-friends-minetest/block_league",
@@ -18,7 +18,7 @@
       "readme_url": "https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/README.md",
       "description": "S4 League inspired shooter minigame for Luanti",
       "default_branch": "master",
-      "updated_at": "2026-12-03T13:52:44.933Z",
+      "updated_at": "2026-12-03T22:40:55.052Z",
       "license": {
         "name": "Unknown"
       },
@@ -1248,5 +1248,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-03T18:09:05Z"
+  "now": "2026-12-04T09:40:58Z"
 }
