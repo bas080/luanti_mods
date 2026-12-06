@@ -4,7 +4,7 @@
       "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/block_league",
       "author": "zughy-friends-minetest",
-      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1796337655",
+      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1796516531",
       "website": "",
       "repo_name": "Block League",
       "html_url": "https://gitlab.com/zughy-friends-minetest/block_league",
@@ -18,7 +18,7 @@
       "readme_url": "https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/README.md",
       "description": "S4 League inspired shooter minigame for Luanti",
       "default_branch": "master",
-      "updated_at": "2026-12-03T22:40:55.052Z",
+      "updated_at": "2026-12-05T23:54:43.695Z",
       "license": {
         "name": "Unknown"
       },
@@ -513,7 +513,7 @@
       "hosted_on": "Gitlab",
       "full_name": "rangeTonic/areas_helper_tools",
       "author": "rangeTonic",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/2222587/avatar.png?v=1795982420",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/2222587/avatar.png?v=1796500042",
       "website": "",
       "repo_name": "areas_helper_tools",
       "html_url": "https://gitlab.com/rangeTonic/areas_helper_tools",
@@ -1248,5 +1248,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-05T19:14:46Z"
+  "now": "2026-12-06T01:41:06Z"
 }
