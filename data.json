@@ -4,7 +4,7 @@
       "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/weapons_lib",
       "author": "zughy-friends-minetest",
-      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/52006599/icon.png?v=1796748226",
+      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/52006599/icon.png?v=1796777782",
       "website": "",
       "repo_name": "weapons_lib",
       "html_url": "https://gitlab.com/zughy-friends-minetest/weapons_lib",
@@ -18,7 +18,7 @@
       "readme_url": "https://gitlab.com/zughy-friends-minetest/weapons_lib/-/raw/main/README.md",
       "description": "Luanti library to easily register new weapons",
       "default_branch": "main",
-      "updated_at": "2026-12-08T16:38:40.570Z",
+      "updated_at": "2026-12-09T00:56:22.245Z",
       "license": {
         "name": "Unknown"
       },
@@ -1254,5 +1254,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-09T00:09:55Z"
+  "now": "2026-12-09T11:25:50Z"
 }
