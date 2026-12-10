@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "hosted_on": "Github",
+      "full_name": "HvKOkla/Eldoria",
+      "author": "HvKOkla",
+      "avatar_url": "https://avatars.githubusercontent.com/u/292593058?v=4",
+      "website": "",
+      "repo_name": "Eldoria",
+      "html_url": "https://github.com/HvKOkla/Eldoria",
+      "https_clone_url": "https://github.com/HvKOkla/Eldoria.git",
+      "ssh_clone_url": "git@github.com:HvKOkla/Eldoria.git",
+      "issues_url": "https://github.com/HvKOkla/Eldoria/issues",
+      "open_issues": 0,
+      "stars": 0,
+      "forks": 0,
+      "zip_url": "https://github.com/HvKOkla/Eldoria/archive/refs/heads/main/Eldoria.zip",
+      "description": "🔀 Mirror of https://codeberg.org/HvK_Okla/Eldoria 🚀 Pull Requests and Issues are only accepted on Codeberg, thanks!",
+      "default_branch": "main",
+      "updated_at": "2026-12-10T16:19:31Z",
+      "license": {
+        "name": "GNU General Public License v3.0"
+      },
+      "topics": [
+        "lua",
+        "lua-programming",
+        "luanti",
+        "luanti-game",
+        "luanti-mod",
+        "luanti-modding",
+        "modding",
+        "modding-games"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/HvKOkla/Eldoria/main/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/HvKOkla/Eldoria/main/README.md",
+      "has_stats": false
+    },
+    {
       "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/dialogues",
       "author": "zughy-friends-minetest",
@@ -91,41 +126,6 @@
         "minigames"
       ],
       "image_raw": "https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png",
-      "has_stats": true
-    },
-    {
-      "hosted_on": "Github",
-      "full_name": "HvKOkla/Eldoria",
-      "author": "HvKOkla",
-      "avatar_url": "https://avatars.githubusercontent.com/u/292593058?v=4",
-      "website": "",
-      "repo_name": "Eldoria",
-      "html_url": "https://github.com/HvKOkla/Eldoria",
-      "https_clone_url": "https://github.com/HvKOkla/Eldoria.git",
-      "ssh_clone_url": "git@github.com:HvKOkla/Eldoria.git",
-      "issues_url": "https://github.com/HvKOkla/Eldoria/issues",
-      "open_issues": 0,
-      "stars": 1,
-      "forks": 0,
-      "zip_url": "https://github.com/HvKOkla/Eldoria/archive/refs/heads/main/Eldoria.zip",
-      "description": "🔀 Mirror of https://codeberg.org/HvK_Okla/Eldoria 🚀 Pull Requests and Issues are only accepted on Codeberg, thanks!",
-      "default_branch": "main",
-      "updated_at": "2026-12-07T10:40:26Z",
-      "license": {
-        "name": "GNU General Public License v3.0"
-      },
-      "topics": [
-        "lua",
-        "lua-programming",
-        "luanti",
-        "luanti-game",
-        "luanti-mod",
-        "luanti-modding",
-        "modding",
-        "modding-games"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/HvKOkla/Eldoria/main/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/HvKOkla/Eldoria/main/README.md",
       "has_stats": true
     },
     {
@@ -1252,5 +1252,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-10T03:00:12Z"
+  "now": "2026-12-10T18:09:29Z"
 }
