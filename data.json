@@ -2,6 +2,36 @@
   "items": [
     {
       "hosted_on": "Gitlab",
+      "full_name": "zughy-friends-minetest/dialogues",
+      "author": "zughy-friends-minetest",
+      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/67800245/dialogues_icon.png?v=1796856431",
+      "website": "",
+      "repo_name": "Dialogues",
+      "html_url": "https://gitlab.com/zughy-friends-minetest/dialogues",
+      "https_clone_url": "https://gitlab.com/zughy-friends-minetest/dialogues.git",
+      "ssh_clone_url": "git@gitlab.com:zughy-friends-minetest/dialogues.git",
+      "issues_url": "https://gitlab.com/zughy-friends-minetest/dialogues/-/issues",
+      "open_issues": 0,
+      "stars": 0,
+      "forks": 0,
+      "zip_url": "https://gitlab.com/zughy-friends-minetest/dialogues/-/archive/main/dialogues.zip",
+      "readme_url": "https://gitlab.com/zughy-friends-minetest/dialogues/-/raw/main/README.md",
+      "description": "Dialogue mod for Luanti",
+      "default_branch": "main",
+      "updated_at": "2026-12-09T22:47:11.256Z",
+      "license": {
+        "name": "Unknown"
+      },
+      "topics": [
+        "Luanti",
+        "mod",
+        "videogames"
+      ],
+      "image_raw": "https://gitlab.com/zughy-friends-minetest/dialogues/-/raw/main/screenshot.png",
+      "has_stats": false
+    },
+    {
+      "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/weapons_lib",
       "author": "zughy-friends-minetest",
       "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/52006599/icon.png?v=1796777782",
@@ -221,7 +251,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/natural_habitat",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796730913",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796825967",
       "website": "",
       "repo_name": "Natural Habitat",
       "html_url": "https://gitlab.com/Mish7913/natural_habitat",
@@ -251,7 +281,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/craftoplus",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796730913",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796825967",
       "website": "",
       "repo_name": "CraftoPlus",
       "html_url": "https://gitlab.com/Mish7913/craftoplus",
@@ -281,7 +311,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/m7a",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796730913",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1796825967",
       "website": "",
       "repo_name": "m7a",
       "html_url": "https://gitlab.com/Mish7913/m7a",
@@ -736,7 +766,7 @@
       "https_clone_url": "https://github.com/minetest-mods/digtron.git",
       "ssh_clone_url": "git@github.com:minetest-mods/digtron.git",
       "issues_url": "https://github.com/minetest-mods/digtron/issues",
-      "open_issues": 32,
+      "open_issues": 31,
       "stars": 23,
       "forks": 37,
       "zip_url": "https://github.com/minetest-mods/digtron/archive/refs/heads/master/digtron.zip",
@@ -1159,38 +1189,6 @@
       "has_stats": true
     },
     {
-      "hosted_on": "Gitlab",
-      "full_name": "zughy-friends-minetest/classy",
-      "author": "zughy-friends-minetest",
-      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/59075991/classyy.png?v=1786920784",
-      "website": "",
-      "repo_name": "Classy",
-      "html_url": "https://gitlab.com/zughy-friends-minetest/classy",
-      "https_clone_url": "https://gitlab.com/zughy-friends-minetest/classy.git",
-      "ssh_clone_url": "git@gitlab.com:zughy-friends-minetest/classy.git",
-      "issues_url": "https://gitlab.com/zughy-friends-minetest/classy/-/issues",
-      "open_issues": 0,
-      "stars": 0,
-      "forks": 0,
-      "zip_url": "https://gitlab.com/zughy-friends-minetest/classy/-/archive/main/classy.zip",
-      "readme_url": "https://gitlab.com/zughy-friends-minetest/classy/-/raw/main/README.md",
-      "description": "Luanti library to create player classes",
-      "default_branch": "main",
-      "updated_at": "2026-08-16T22:38:06.171Z",
-      "license": {
-        "name": "Unknown"
-      },
-      "topics": [
-        "Luanti",
-        "api",
-        "classes",
-        "library",
-        "minetest"
-      ],
-      "image_raw": "https://gitlab.com/zughy-friends-minetest/classy/-/raw/main/screenshot.png",
-      "has_stats": false
-    },
-    {
       "hosted_on": "Github",
       "full_name": "minetest-mods/facade",
       "author": "minetest-mods",
@@ -1254,5 +1252,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-09T11:25:50Z"
+  "now": "2026-12-10T03:00:12Z"
 }
