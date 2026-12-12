@@ -4,7 +4,7 @@
       "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/arena_lib",
       "author": "zughy-friends-minetest",
-      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/17833551/arena_lib.png?v=1797000128",
+      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/17833551/arena_lib.png?v=1797102486",
       "website": "",
       "repo_name": "arena_lib",
       "html_url": "https://gitlab.com/zughy-friends-minetest/arena_lib",
@@ -18,7 +18,7 @@
       "readme_url": "https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/README.md",
       "description": "Luanti library working as a core manager for any minigame you have in mind",
       "default_branch": "master",
-      "updated_at": "2026-12-11T14:42:08.240Z",
+      "updated_at": "2026-12-12T19:08:06.964Z",
       "license": {
         "name": "Unknown"
       },
@@ -824,37 +824,6 @@
     },
     {
       "hosted_on": "Github",
-      "full_name": "luk3yx/minetest-flow",
-      "author": "luk3yx",
-      "avatar_url": "https://avatars.githubusercontent.com/u/3182651?v=4",
-      "website": "",
-      "repo_name": "minetest-flow",
-      "html_url": "https://github.com/luk3yx/minetest-flow",
-      "https_clone_url": "https://github.com/luk3yx/minetest-flow.git",
-      "ssh_clone_url": "git@github.com:luk3yx/minetest-flow.git",
-      "issues_url": "https://github.com/luk3yx/minetest-flow/issues",
-      "open_issues": 2,
-      "stars": 8,
-      "forks": 2,
-      "zip_url": "https://github.com/luk3yx/minetest-flow/archive/refs/heads/main/minetest-flow.zip",
-      "description": "Yet another formspec library for ~~Minetest~~ Luanti",
-      "default_branch": "main",
-      "updated_at": "2026-10-27T02:13:35Z",
-      "license": {
-        "name": "GNU Lesser General Public License v2.1"
-      },
-      "topics": [
-        "luanti",
-        "luanti-mod",
-        "minetest",
-        "minetest-mod"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/luk3yx/minetest-flow/main/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/luk3yx/minetest-flow/main/README.md",
-      "has_stats": true
-    },
-    {
-      "hosted_on": "Github",
       "full_name": "mt-mods/circuits",
       "author": "mt-mods",
       "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
@@ -1190,6 +1159,35 @@
     },
     {
       "hosted_on": "Github",
+      "full_name": "SmallJoker/exchange_shop",
+      "author": "SmallJoker",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1497498?v=4",
+      "website": "https://content.luanti.org/packages/Krock/exchange_shop/",
+      "repo_name": "exchange_shop",
+      "html_url": "https://github.com/SmallJoker/exchange_shop",
+      "https_clone_url": "https://github.com/SmallJoker/exchange_shop.git",
+      "ssh_clone_url": "git@github.com:SmallJoker/exchange_shop.git",
+      "issues_url": "https://github.com/SmallJoker/exchange_shop/issues",
+      "open_issues": 0,
+      "stars": 6,
+      "forks": 3,
+      "zip_url": "https://github.com/SmallJoker/exchange_shop/archive/refs/heads/master/exchange_shop.zip",
+      "description": "Minetest/Luanti Mod that provides a simple exchange shop (currency compatible)",
+      "default_branch": "master",
+      "updated_at": "2026-08-16T16:12:16Z",
+      "license": {
+        "name": "Unknown"
+      },
+      "topics": [
+        "luanti-mod",
+        "minetest-mod"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/SmallJoker/exchange_shop/master/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/SmallJoker/exchange_shop/master/README.md",
+      "has_stats": true
+    },
+    {
+      "hosted_on": "Github",
       "full_name": "minetest-mods/facade",
       "author": "minetest-mods",
       "avatar_url": "https://avatars.githubusercontent.com/u/16545761?v=4",
@@ -1252,5 +1250,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-12T03:22:00Z"
+  "now": "2026-12-12T19:39:20Z"
 }

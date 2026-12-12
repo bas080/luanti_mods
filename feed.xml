@@ -16,7 +16,7 @@
     <guid>https://gitlab.com/zughy-friends-minetest/arena_lib</guid>
     <author>zughy-friends-minetest</author>
     <description><![CDATA[
-      <img src="https://gitlab.com/uploads/-/system/project/avatar/17833551/arena_lib.png?v=1797000128" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <img src="https://gitlab.com/uploads/-/system/project/avatar/17833551/arena_lib.png?v=1797102486" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
       <strong>zughy-friends-minetest</strong><br>
       Luanti library working as a core manager for any minigame you have in mind<br>
       License: Unknown<br>
@@ -26,7 +26,7 @@
 
     <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png" width="150" height="150" />
     <enclosure url="https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png" type="image/png" />
-    <pubDate>2026-12-11T14:42:08.240Z</pubDate>
+    <pubDate>2026-12-12T19:08:06.964Z</pubDate>
   </item>
   <item>
     <title>Eldoria (Github)</title>
@@ -479,24 +479,6 @@
     <pubDate>2026-10-28T19:57:14Z</pubDate>
   </item>
   <item>
-    <title>minetest-flow (Github)</title>
-    <link>https://bas080.github.io/luanti_mods/#luk3yx/minetest-flow</link>
-    <guid>https://github.com/luk3yx/minetest-flow</guid>
-    <author>luk3yx</author>
-    <description><![CDATA[
-      <img src="https://avatars.githubusercontent.com/u/3182651?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>luk3yx</strong><br>
-      Yet another formspec library for ~~Minetest~~ Luanti<br>
-      License: GNU Lesser General Public License v2.1<br>
-      <a href="https://github.com/luk3yx/minetest-flow/archive/refs/heads/main/minetest-flow.zip">Download ZIP</a><br>
-      <img src="https://raw.githubusercontent.com/luk3yx/minetest-flow/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://raw.githubusercontent.com/luk3yx/minetest-flow/main/screenshot.png" width="150" height="150" />
-    <enclosure url="https://raw.githubusercontent.com/luk3yx/minetest-flow/main/screenshot.png" type="image/png" />
-    <pubDate>2026-10-27T02:13:35Z</pubDate>
-  </item>
-  <item>
     <title>circuits (Github)</title>
     <link>https://bas080.github.io/luanti_mods/#mt-mods/circuits</link>
     <guid>https://github.com/mt-mods/circuits</guid>
@@ -693,6 +675,24 @@
     <media:thumbnail url="https://raw.githubusercontent.com/mt-mods/ehlphabet/master/screenshot.png" width="150" height="150" />
     <enclosure url="https://raw.githubusercontent.com/mt-mods/ehlphabet/master/screenshot.png" type="image/png" />
     <pubDate>2026-08-25T19:45:17Z</pubDate>
+  </item>
+  <item>
+    <title>exchange_shop (Github)</title>
+    <link>https://bas080.github.io/luanti_mods/#SmallJoker/exchange_shop</link>
+    <guid>https://github.com/SmallJoker/exchange_shop</guid>
+    <author>SmallJoker</author>
+    <description><![CDATA[
+      <img src="https://avatars.githubusercontent.com/u/1497498?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>SmallJoker</strong><br>
+      Minetest&#x2F;Luanti Mod that provides a simple exchange shop (currency compatible)<br>
+      License: Unknown<br>
+      <a href="https://github.com/SmallJoker/exchange_shop/archive/refs/heads/master/exchange_shop.zip">Download ZIP</a><br>
+      <img src="https://raw.githubusercontent.com/SmallJoker/exchange_shop/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://raw.githubusercontent.com/SmallJoker/exchange_shop/master/screenshot.png" width="150" height="150" />
+    <enclosure url="https://raw.githubusercontent.com/SmallJoker/exchange_shop/master/screenshot.png" type="image/png" />
+    <pubDate>2026-08-16T16:12:16Z</pubDate>
   </item>
   <item>
     <title>facade (Github)</title>
