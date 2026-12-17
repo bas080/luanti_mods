@@ -11,6 +11,24 @@
   </image>
 
   <item>
+    <title>Eldoria (Github)</title>
+    <link>https://bas080.github.io/luanti_mods/#HvKOkla/Eldoria</link>
+    <guid>https://github.com/HvKOkla/Eldoria</guid>
+    <author>HvKOkla</author>
+    <description><![CDATA[
+      <img src="https://avatars.githubusercontent.com/u/292593058?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>HvKOkla</strong><br>
+      🔀 Mirror of https:&#x2F;&#x2F;codeberg.org&#x2F;HvK_Okla&#x2F;Eldoria 🚀 Pull Requests and Issues are only accepted on Codeberg, thanks!<br>
+      License: GNU General Public License v3.0<br>
+      <a href="https://github.com/HvKOkla/Eldoria/archive/refs/heads/main/Eldoria.zip">Download ZIP</a><br>
+      <img src="https://raw.githubusercontent.com/HvKOkla/Eldoria/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://raw.githubusercontent.com/HvKOkla/Eldoria/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://raw.githubusercontent.com/HvKOkla/Eldoria/main/screenshot.png" type="image/png" />
+    <pubDate>2026-12-17T09:37:38Z</pubDate>
+  </item>
+  <item>
     <title>MariaReputation (Gitlab)</title>
     <link>https://bas080.github.io/luanti_mods/#Sakura-Mods/luanti-mods/MariaReputation</link>
     <guid>https://gitlab.com/Sakura-Mods/luanti-mods/MariaReputation</guid>
@@ -137,24 +155,6 @@
     <pubDate>2026-12-13T20:02:39.180Z</pubDate>
   </item>
   <item>
-    <title>Eldoria (Github)</title>
-    <link>https://bas080.github.io/luanti_mods/#HvKOkla/Eldoria</link>
-    <guid>https://github.com/HvKOkla/Eldoria</guid>
-    <author>HvKOkla</author>
-    <description><![CDATA[
-      <img src="https://avatars.githubusercontent.com/u/292593058?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>HvKOkla</strong><br>
-      🔀 Mirror of https:&#x2F;&#x2F;codeberg.org&#x2F;HvK_Okla&#x2F;Eldoria 🚀 Pull Requests and Issues are only accepted on Codeberg, thanks!<br>
-      License: GNU General Public License v3.0<br>
-      <a href="https://github.com/HvKOkla/Eldoria/archive/refs/heads/main/Eldoria.zip">Download ZIP</a><br>
-      <img src="https://raw.githubusercontent.com/HvKOkla/Eldoria/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://raw.githubusercontent.com/HvKOkla/Eldoria/main/screenshot.png" width="150" height="150" />
-    <enclosure url="https://raw.githubusercontent.com/HvKOkla/Eldoria/main/screenshot.png" type="image/png" />
-    <pubDate>2026-12-10T16:19:31Z</pubDate>
-  </item>
-  <item>
     <title>Whitelist (Gitlab)</title>
     <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/whitelist</link>
     <guid>https://gitlab.com/zughy-friends-minetest/whitelist</guid>
@@ -178,7 +178,7 @@
     <guid>https://gitlab.com/Mish7913/natural_habitat</guid>
     <author>Mish7913</author>
     <description><![CDATA[
-      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797425745" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797506800" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
       <strong>Mish7913</strong><br>
       Mod for &quot;Minetest Game&quot; and &quot;MineClonia&quot;.<br>
       License: Unknown<br>
@@ -196,7 +196,7 @@
     <guid>https://gitlab.com/Mish7913/craftoplus</guid>
     <author>Mish7913</author>
     <description><![CDATA[
-      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797425745" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797506800" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
       <strong>Mish7913</strong><br>
       Mod for Luanti games.<br>
       License: Unknown<br>
@@ -214,7 +214,7 @@
     <guid>https://gitlab.com/Mish7913/m7a</guid>
     <author>Mish7913</author>
     <description><![CDATA[
-      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797425745" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797506800" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
       <strong>Mish7913</strong><br>
       API for Lianti Game<br>
       License: Unknown<br>
