@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "hosted_on": "Gitlab",
+      "full_name": "zughy-friends-minetest/panel_lib",
+      "author": "zughy-friends-minetest",
+      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/18125415/panel_lib.png?v=1797620366",
+      "website": "",
+      "repo_name": "panel_lib",
+      "html_url": "https://gitlab.com/zughy-friends-minetest/panel_lib",
+      "https_clone_url": "https://gitlab.com/zughy-friends-minetest/panel_lib.git",
+      "ssh_clone_url": "git@gitlab.com:zughy-friends-minetest/panel_lib.git",
+      "issues_url": "https://gitlab.com/zughy-friends-minetest/panel_lib/-/issues",
+      "open_issues": 0,
+      "stars": 0,
+      "forks": 2,
+      "zip_url": "https://gitlab.com/zughy-friends-minetest/panel_lib/-/archive/master/panel_lib.zip",
+      "readme_url": "https://gitlab.com/zughy-friends-minetest/panel_lib/-/raw/master/README.md",
+      "description": "Library for Luanti allowing modders to create complex scoreboards in an easy way",
+      "default_branch": "master",
+      "updated_at": "2026-12-18T18:59:26.541Z",
+      "license": {
+        "name": "Unknown"
+      },
+      "topics": [
+        "Luanti",
+        "library",
+        "minetest"
+      ],
+      "image_raw": "https://gitlab.com/zughy-friends-minetest/panel_lib/-/raw/master/screenshot.png",
+      "has_stats": true
+    },
+    {
       "hosted_on": "Github",
       "full_name": "HvKOkla/Eldoria",
       "author": "HvKOkla",
@@ -64,36 +94,6 @@
       ],
       "image_raw": "https://gitlab.com/Sakura-Mods/luanti-mods/MariaReputation/-/raw/release/screenshot.png",
       "has_stats": false
-    },
-    {
-      "hosted_on": "Gitlab",
-      "full_name": "zughy-friends-minetest/panel_lib",
-      "author": "zughy-friends-minetest",
-      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/18125415/panel_lib.png?v=1797380967",
-      "website": "",
-      "repo_name": "panel_lib",
-      "html_url": "https://gitlab.com/zughy-friends-minetest/panel_lib",
-      "https_clone_url": "https://gitlab.com/zughy-friends-minetest/panel_lib.git",
-      "ssh_clone_url": "git@gitlab.com:zughy-friends-minetest/panel_lib.git",
-      "issues_url": "https://gitlab.com/zughy-friends-minetest/panel_lib/-/issues",
-      "open_issues": 0,
-      "stars": 0,
-      "forks": 2,
-      "zip_url": "https://gitlab.com/zughy-friends-minetest/panel_lib/-/archive/master/panel_lib.zip",
-      "readme_url": "https://gitlab.com/zughy-friends-minetest/panel_lib/-/raw/master/README.md",
-      "description": "Library for Luanti allowing modders to create complex scoreboards in an easy way",
-      "default_branch": "master",
-      "updated_at": "2026-12-16T00:14:37.931Z",
-      "license": {
-        "name": "Unknown"
-      },
-      "topics": [
-        "Luanti",
-        "library",
-        "minetest"
-      ],
-      "image_raw": "https://gitlab.com/zughy-friends-minetest/panel_lib/-/raw/master/screenshot.png",
-      "has_stats": true
     },
     {
       "hosted_on": "Gitlab",
@@ -1249,5 +1249,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-18T16:14:27Z"
+  "now": "2026-12-18T21:08:28Z"
 }
