@@ -1,6 +1,37 @@
 {
   "items": [
     {
+      "hosted_on": "Github",
+      "full_name": "minetest-mods/lightning",
+      "author": "minetest-mods",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16545761?v=4",
+      "website": "https://content.luanti.org/packages/sofar/lightning/",
+      "repo_name": "lightning",
+      "html_url": "https://github.com/minetest-mods/lightning",
+      "https_clone_url": "https://github.com/minetest-mods/lightning.git",
+      "ssh_clone_url": "git@github.com:minetest-mods/lightning.git",
+      "issues_url": "https://github.com/minetest-mods/lightning/issues",
+      "open_issues": 3,
+      "stars": 14,
+      "forks": 18,
+      "zip_url": "https://github.com/minetest-mods/lightning/archive/refs/heads/master/lightning.zip",
+      "description": "A mod that adds thunder and lightning effects.",
+      "default_branch": "master",
+      "updated_at": "2026-12-19T10:14:36Z",
+      "license": {
+        "name": "Other"
+      },
+      "topics": [
+        "environment",
+        "lightning",
+        "luanti-mod",
+        "minetest-mod"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/minetest-mods/lightning/master/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/minetest-mods/lightning/master/README.md",
+      "has_stats": true
+    },
+    {
       "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/panel_lib",
       "author": "zughy-friends-minetest",
@@ -761,35 +792,6 @@
     },
     {
       "hosted_on": "Github",
-      "full_name": "minetest-mods/emote",
-      "author": "minetest-mods",
-      "avatar_url": "https://avatars.githubusercontent.com/u/16545761?v=4",
-      "website": "https://content.luanti.org/packages/sofar/emote/",
-      "repo_name": "emote",
-      "html_url": "https://github.com/minetest-mods/emote",
-      "https_clone_url": "https://github.com/minetest-mods/emote.git",
-      "ssh_clone_url": "git@github.com:minetest-mods/emote.git",
-      "issues_url": "https://github.com/minetest-mods/emote/issues",
-      "open_issues": 1,
-      "stars": 6,
-      "forks": 5,
-      "zip_url": "https://github.com/minetest-mods/emote/archive/refs/heads/master/emote.zip",
-      "description": "Emote - a player emote API",
-      "default_branch": "master",
-      "updated_at": "2026-11-01T09:47:30Z",
-      "license": {
-        "name": "GNU Lesser General Public License v2.1"
-      },
-      "topics": [
-        "luanti-mod",
-        "minetest-mod"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/minetest-mods/emote/master/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/minetest-mods/emote/master/README.md",
-      "has_stats": true
-    },
-    {
-      "hosted_on": "Github",
       "full_name": "mt-mods/circuits",
       "author": "mt-mods",
       "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
@@ -1250,5 +1252,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-19T06:11:45Z"
+  "now": "2026-12-19T12:22:16Z"
 }
