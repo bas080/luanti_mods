@@ -4,7 +4,7 @@
       "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/panel_lib",
       "author": "zughy-friends-minetest",
-      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/18125415/panel_lib.png?v=1797620366",
+      "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/18125415/panel_lib.png?v=1797637999",
       "website": "",
       "repo_name": "panel_lib",
       "html_url": "https://gitlab.com/zughy-friends-minetest/panel_lib",
@@ -18,7 +18,7 @@
       "readme_url": "https://gitlab.com/zughy-friends-minetest/panel_lib/-/raw/master/README.md",
       "description": "Library for Luanti allowing modders to create complex scoreboards in an easy way",
       "default_branch": "master",
-      "updated_at": "2026-12-18T18:59:26.541Z",
+      "updated_at": "2026-12-18T23:53:19.649Z",
       "license": {
         "name": "Unknown"
       },
@@ -29,6 +29,39 @@
       ],
       "image_raw": "https://gitlab.com/zughy-friends-minetest/panel_lib/-/raw/master/screenshot.png",
       "has_stats": true
+    },
+    {
+      "hosted_on": "Github",
+      "full_name": "frank-bonus18/pelican_bike",
+      "author": "frank-bonus18",
+      "avatar_url": "https://avatars.githubusercontent.com/u/213249531?v=4",
+      "website": "",
+      "repo_name": "pelican_bike",
+      "html_url": "https://github.com/frank-bonus18/pelican_bike",
+      "https_clone_url": "https://github.com/frank-bonus18/pelican_bike.git",
+      "ssh_clone_url": "git@github.com:frank-bonus18/pelican_bike.git",
+      "issues_url": "https://github.com/frank-bonus18/pelican_bike/issues",
+      "open_issues": 0,
+      "stars": 0,
+      "forks": 0,
+      "zip_url": "https://github.com/frank-bonus18/pelican_bike/archive/refs/heads/main/pelican_bike.zip",
+      "description": "A rideable pelican that really pedals a bicycle — Luanti mod (Minetest Game / Development Test compatible): bell, hop, passenger cushion, phone touch pad",
+      "default_branch": "main",
+      "updated_at": "2026-12-18T21:08:43Z",
+      "license": {
+        "name": "MIT License"
+      },
+      "topics": [
+        "luanti",
+        "luanti-mod",
+        "minetest",
+        "minetest-game",
+        "minetest-mod",
+        "touch-controls"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/frank-bonus18/pelican_bike/main/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/frank-bonus18/pelican_bike/main/README.md",
+      "has_stats": false
     },
     {
       "hosted_on": "Github",
@@ -757,38 +790,6 @@
     },
     {
       "hosted_on": "Github",
-      "full_name": "minetest-mods/digtron",
-      "author": "minetest-mods",
-      "avatar_url": "https://avatars.githubusercontent.com/u/16545761?v=4",
-      "website": "https://forum.luanti.org/viewtopic.php?f=9&t=16295",
-      "repo_name": "digtron",
-      "html_url": "https://github.com/minetest-mods/digtron",
-      "https_clone_url": "https://github.com/minetest-mods/digtron.git",
-      "ssh_clone_url": "git@github.com:minetest-mods/digtron.git",
-      "issues_url": "https://github.com/minetest-mods/digtron/issues",
-      "open_issues": 31,
-      "stars": 23,
-      "forks": 37,
-      "zip_url": "https://github.com/minetest-mods/digtron/archive/refs/heads/master/digtron.zip",
-      "description": "A modular tunnel boring/construction machine mod for Luanti/Minetest.",
-      "default_branch": "master",
-      "updated_at": "2026-10-28T20:13:47Z",
-      "license": {
-        "name": "Other"
-      },
-      "topics": [
-        "construction",
-        "i18n",
-        "luanti-mod",
-        "minetest-mod",
-        "tunneldigger"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/minetest-mods/digtron/master/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/minetest-mods/digtron/master/README.md",
-      "has_stats": true
-    },
-    {
-      "hosted_on": "Github",
       "full_name": "mt-mods/circuits",
       "author": "mt-mods",
       "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
@@ -1249,5 +1250,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-18T21:08:28Z"
+  "now": "2026-12-19T00:29:50Z"
 }
