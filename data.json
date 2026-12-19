@@ -2,6 +2,36 @@
   "items": [
     {
       "hosted_on": "Github",
+      "full_name": "saradaabura/jp_signs",
+      "author": "saradaabura",
+      "avatar_url": "https://avatars.githubusercontent.com/u/193877466?v=4",
+      "website": "",
+      "repo_name": "jp_signs",
+      "html_url": "https://github.com/saradaabura/jp_signs",
+      "https_clone_url": "https://github.com/saradaabura/jp_signs.git",
+      "ssh_clone_url": "git@github.com:saradaabura/jp_signs.git",
+      "issues_url": "https://github.com/saradaabura/jp_signs/issues",
+      "open_issues": 0,
+      "stars": 1,
+      "forks": 0,
+      "zip_url": "https://github.com/saradaabura/jp_signs/archive/refs/heads/main/jp_signs.zip",
+      "description": "luantiに日本語に対応した看板を追加するmodです",
+      "default_branch": "main",
+      "updated_at": "2026-12-19T16:06:48Z",
+      "license": {
+        "name": "MIT License"
+      },
+      "topics": [
+        "lua",
+        "luanti",
+        "luanti-mod"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/saradaabura/jp_signs/main/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/saradaabura/jp_signs/main/README.md",
+      "has_stats": true
+    },
+    {
+      "hosted_on": "Github",
       "full_name": "minetest-mods/lightning",
       "author": "minetest-mods",
       "avatar_url": "https://avatars.githubusercontent.com/u/16545761?v=4",
@@ -345,7 +375,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/natural_habitat",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797514916",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797697235",
       "website": "",
       "repo_name": "Natural Habitat",
       "html_url": "https://gitlab.com/Mish7913/natural_habitat",
@@ -375,7 +405,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/craftoplus",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797514916",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797697235",
       "website": "",
       "repo_name": "CraftoPlus",
       "html_url": "https://gitlab.com/Mish7913/craftoplus",
@@ -405,7 +435,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/m7a",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797514916",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1797697235",
       "website": "",
       "repo_name": "m7a",
       "html_url": "https://gitlab.com/Mish7913/m7a",
@@ -728,35 +758,6 @@
       ],
       "image_raw": "https://gitlab.com/rangeTonic/areas_helper_tools/-/raw/main/screenshot.png",
       "has_stats": false
-    },
-    {
-      "hosted_on": "Github",
-      "full_name": "sfan5/luanti-developerconsole",
-      "author": "sfan5",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1042418?v=4",
-      "website": "",
-      "repo_name": "luanti-developerconsole",
-      "html_url": "https://github.com/sfan5/luanti-developerconsole",
-      "https_clone_url": "https://github.com/sfan5/luanti-developerconsole.git",
-      "ssh_clone_url": "git@github.com:sfan5/luanti-developerconsole.git",
-      "issues_url": "https://github.com/sfan5/luanti-developerconsole/issues",
-      "open_issues": 0,
-      "stars": 6,
-      "forks": 0,
-      "zip_url": "https://github.com/sfan5/luanti-developerconsole/archive/refs/heads/master/luanti-developerconsole.zip",
-      "description": "Web-based REPL for Luanti",
-      "default_branch": "master",
-      "updated_at": "2026-11-08T13:18:13Z",
-      "license": {
-        "name": "GNU Lesser General Public License v2.1"
-      },
-      "topics": [
-        "luanti",
-        "luanti-mod"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/sfan5/luanti-developerconsole/master/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/sfan5/luanti-developerconsole/master/README.md",
-      "has_stats": true
     },
     {
       "hosted_on": "Github",
@@ -1252,5 +1253,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-19T12:22:16Z"
+  "now": "2026-12-19T17:37:55Z"
 }
