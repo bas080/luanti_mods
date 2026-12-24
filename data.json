@@ -2,6 +2,36 @@
   "items": [
     {
       "hosted_on": "Gitlab",
+      "full_name": "Sakura-Mods/MariaReputation",
+      "author": "Sakura-Mods",
+      "avatar_url": "https://gitlab.com//uploads/-/system/group/avatar/123192621/Sakura_Logo.png?v=1783547764",
+      "website": "",
+      "repo_name": "MariaReputation",
+      "html_url": "https://gitlab.com/Sakura-Mods/MariaReputation",
+      "https_clone_url": "https://gitlab.com/Sakura-Mods/MariaReputation.git",
+      "ssh_clone_url": "git@gitlab.com:Sakura-Mods/MariaReputation.git",
+      "issues_url": "https://gitlab.com/Sakura-Mods/MariaReputation/-/issues",
+      "open_issues": 0,
+      "stars": 0,
+      "forks": 0,
+      "zip_url": "https://gitlab.com/Sakura-Mods/MariaReputation/-/archive/release/MariaReputation.zip",
+      "readme_url": "https://gitlab.com/Sakura-Mods/MariaReputation/-/raw/release/README.md",
+      "description": "Adiciona um sistema de reputação simples ao seu servidor!",
+      "default_branch": "release",
+      "updated_at": "2026-12-24T01:18:39.025Z",
+      "license": {
+        "name": "Unknown"
+      },
+      "topics": [
+        "Luanti",
+        "lua",
+        "minetest"
+      ],
+      "image_raw": "https://gitlab.com/Sakura-Mods/MariaReputation/-/raw/release/screenshot.png",
+      "has_stats": false
+    },
+    {
+      "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/arena_lib",
       "author": "zughy-friends-minetest",
       "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/17833551/arena_lib.png?v=1798051246",
@@ -92,36 +122,6 @@
       ],
       "image_raw": "https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png",
       "has_stats": true
-    },
-    {
-      "hosted_on": "Gitlab",
-      "full_name": "Sakura-Mods/MariaReputation",
-      "author": "Sakura-Mods",
-      "avatar_url": "https://gitlab.com//uploads/-/system/group/avatar/123192621/Sakura_Logo.png?v=1783547764",
-      "website": "",
-      "repo_name": "MariaReputation",
-      "html_url": "https://gitlab.com/Sakura-Mods/MariaReputation",
-      "https_clone_url": "https://gitlab.com/Sakura-Mods/MariaReputation.git",
-      "ssh_clone_url": "git@gitlab.com:Sakura-Mods/MariaReputation.git",
-      "issues_url": "https://gitlab.com/Sakura-Mods/MariaReputation/-/issues",
-      "open_issues": 0,
-      "stars": 0,
-      "forks": 0,
-      "zip_url": "https://gitlab.com/Sakura-Mods/MariaReputation/-/archive/release/MariaReputation.zip",
-      "readme_url": "https://gitlab.com/Sakura-Mods/MariaReputation/-/raw/release/README.md",
-      "description": "Adiciona um sistema de reputação simples ao seu servidor!",
-      "default_branch": "release",
-      "updated_at": "2026-12-22T13:26:38.761Z",
-      "license": {
-        "name": "Unknown"
-      },
-      "topics": [
-        "Luanti",
-        "lua",
-        "minetest"
-      ],
-      "image_raw": "https://gitlab.com/Sakura-Mods/MariaReputation/-/raw/release/screenshot.png",
-      "has_stats": false
     },
     {
       "hosted_on": "Gitlab",
@@ -1253,5 +1253,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-23T22:56:38Z"
+  "now": "2026-12-24T03:14:36Z"
 }
