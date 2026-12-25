@@ -407,24 +407,6 @@
     <pubDate>2026-11-10T14:41:39Z</pubDate>
   </item>
   <item>
-    <title>melterns (Github)</title>
-    <link>https://bas080.github.io/luanti_mods/#LunaSquee/melterns</link>
-    <guid>https://github.com/LunaSquee/melterns</guid>
-    <author>LunaSquee</author>
-    <description><![CDATA[
-      <img src="https://avatars.githubusercontent.com/u/6363179?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>LunaSquee</strong><br>
-      Tinkers Construct-esque mod for Luanti 5.6.0+<br>
-      License: MIT License<br>
-      <a href="https://github.com/LunaSquee/melterns/archive/refs/heads/master/melterns.zip">Download ZIP</a><br>
-      <img src="https://raw.githubusercontent.com/LunaSquee/melterns/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://raw.githubusercontent.com/LunaSquee/melterns/master/screenshot.png" width="150" height="150" />
-    <enclosure url="https://raw.githubusercontent.com/LunaSquee/melterns/master/screenshot.png" type="image/png" />
-    <pubDate>2026-11-10T13:56:25Z</pubDate>
-  </item>
-  <item>
     <title>areas_helper_tools (Gitlab)</title>
     <link>https://bas080.github.io/luanti_mods/#rangeTonic/areas_helper_tools</link>
     <guid>https://gitlab.com/rangeTonic/areas_helper_tools</guid>
@@ -495,6 +477,24 @@
     <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/soothing-32/-/raw/master/screenshot.png" width="150" height="150" />
     <enclosure url="https://gitlab.com/zughy-friends-minetest/soothing-32/-/raw/master/screenshot.png" type="image/png" />
     <pubDate>2026-10-11T11:45:19.482Z</pubDate>
+  </item>
+  <item>
+    <title>signlike_letters (Github)</title>
+    <link>https://bas080.github.io/luanti_mods/#limafresh/signlike_letters</link>
+    <guid>https://github.com/limafresh/signlike_letters</guid>
+    <author>limafresh</author>
+    <description><![CDATA[
+      <img src="https://avatars.githubusercontent.com/u/173814432?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>limafresh</strong><br>
+      A mod for Luanti that adds sign-like letters in various colors, with and without light<br>
+      License: Creative Commons Zero v1.0 Universal<br>
+      <a href="https://github.com/limafresh/signlike_letters/archive/refs/heads/main/signlike_letters.zip">Download ZIP</a><br>
+      <img src="https://raw.githubusercontent.com/limafresh/signlike_letters/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://raw.githubusercontent.com/limafresh/signlike_letters/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://raw.githubusercontent.com/limafresh/signlike_letters/main/screenshot.png" type="image/png" />
+    <pubDate>2026-10-07T18:42:43Z</pubDate>
   </item>
   <item>
     <title>Collectible skins (Gitlab)</title>
