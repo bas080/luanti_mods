@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "hosted_on": "Github",
+      "full_name": "limafresh/signlike_letters",
+      "author": "limafresh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/173814432?v=4",
+      "website": "https://content.luanti.org/packages/limafresh/signlike_letters",
+      "repo_name": "signlike_letters",
+      "html_url": "https://github.com/limafresh/signlike_letters",
+      "https_clone_url": "https://github.com/limafresh/signlike_letters.git",
+      "ssh_clone_url": "git@github.com:limafresh/signlike_letters.git",
+      "issues_url": "https://github.com/limafresh/signlike_letters/issues",
+      "open_issues": 0,
+      "stars": 1,
+      "forks": 0,
+      "zip_url": "https://github.com/limafresh/signlike_letters/archive/refs/heads/main/signlike_letters.zip",
+      "description": "A mod for Luanti that adds sign-like letters in various colors, with and without light",
+      "default_branch": "main",
+      "updated_at": "2026-12-26T19:21:33Z",
+      "license": {
+        "name": "Creative Commons Zero v1.0 Universal"
+      },
+      "topics": [
+        "lua-mod",
+        "lua-project",
+        "luanti",
+        "luanti-mod",
+        "luanti-modding",
+        "minetest",
+        "minetest-mod"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/limafresh/signlike_letters/main/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/limafresh/signlike_letters/main/README.md",
+      "has_stats": true
+    },
+    {
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/m7a",
       "author": "Mish7913",
@@ -825,40 +859,6 @@
       "has_stats": true
     },
     {
-      "hosted_on": "Github",
-      "full_name": "limafresh/signlike_letters",
-      "author": "limafresh",
-      "avatar_url": "https://avatars.githubusercontent.com/u/173814432?v=4",
-      "website": "https://content.luanti.org/packages/limafresh/signlike_letters",
-      "repo_name": "signlike_letters",
-      "html_url": "https://github.com/limafresh/signlike_letters",
-      "https_clone_url": "https://github.com/limafresh/signlike_letters.git",
-      "ssh_clone_url": "git@github.com:limafresh/signlike_letters.git",
-      "issues_url": "https://github.com/limafresh/signlike_letters/issues",
-      "open_issues": 0,
-      "stars": 0,
-      "forks": 0,
-      "zip_url": "https://github.com/limafresh/signlike_letters/archive/refs/heads/main/signlike_letters.zip",
-      "description": "A mod for Luanti that adds sign-like letters in various colors, with and without light",
-      "default_branch": "main",
-      "updated_at": "2026-10-07T18:42:43Z",
-      "license": {
-        "name": "Creative Commons Zero v1.0 Universal"
-      },
-      "topics": [
-        "lua-mod",
-        "lua-project",
-        "luanti",
-        "luanti-mod",
-        "luanti-modding",
-        "minetest",
-        "minetest-mod"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/limafresh/signlike_letters/main/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/limafresh/signlike_letters/main/README.md",
-      "has_stats": false
-    },
-    {
       "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/collectible-skins",
       "author": "zughy-friends-minetest",
@@ -1257,5 +1257,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-26T18:04:19Z"
+  "now": "2026-12-26T21:49:33Z"
 }
