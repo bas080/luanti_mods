@@ -2,6 +2,68 @@
   "items": [
     {
       "hosted_on": "Gitlab",
+      "full_name": "Mish7913/m7a",
+      "author": "Mish7913",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798303913",
+      "website": "",
+      "repo_name": "m7a",
+      "html_url": "https://gitlab.com/Mish7913/m7a",
+      "https_clone_url": "https://gitlab.com/Mish7913/m7a.git",
+      "ssh_clone_url": "git@gitlab.com:Mish7913/m7a.git",
+      "issues_url": "https://gitlab.com/Mish7913/m7a/-/issues",
+      "open_issues": 0,
+      "stars": 0,
+      "forks": 0,
+      "zip_url": "https://gitlab.com/Mish7913/m7a/-/archive/main/m7a.zip",
+      "readme_url": "https://gitlab.com/Mish7913/m7a/-/raw/main/README.md",
+      "description": "API for Fast Work",
+      "default_branch": "main",
+      "updated_at": "2026-12-26T17:04:54.922Z",
+      "license": {
+        "name": "Unknown"
+      },
+      "topics": [
+        "Luanti",
+        "blender",
+        "lua",
+        "python"
+      ],
+      "image_raw": "https://gitlab.com/Mish7913/m7a/-/raw/main/screenshot.png",
+      "has_stats": false
+    },
+    {
+      "hosted_on": "Github",
+      "full_name": "nerd-cat/armor_hud",
+      "author": "nerd-cat",
+      "avatar_url": "https://avatars.githubusercontent.com/u/230862861?v=4",
+      "website": "https://content.luanti.org/packages/Senal-D-A-Gunaratna/armor_hud/",
+      "repo_name": "armor_hud",
+      "html_url": "https://github.com/nerd-cat/armor_hud",
+      "https_clone_url": "https://github.com/nerd-cat/armor_hud.git",
+      "ssh_clone_url": "git@github.com:nerd-cat/armor_hud.git",
+      "issues_url": "https://github.com/nerd-cat/armor_hud/issues",
+      "open_issues": 0,
+      "stars": 0,
+      "forks": 0,
+      "zip_url": "https://github.com/nerd-cat/armor_hud/archive/refs/heads/main/armor_hud.zip",
+      "description": "Mineclonia armor HUD for Luanti",
+      "default_branch": "main",
+      "updated_at": "2026-12-26T15:48:48Z",
+      "license": {
+        "name": "MIT License"
+      },
+      "topics": [
+        "luanti",
+        "luanti-mod",
+        "luanti-modding",
+        "mineclonia"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/nerd-cat/armor_hud/main/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/nerd-cat/armor_hud/main/README.md",
+      "has_stats": false
+    },
+    {
+      "hosted_on": "Gitlab",
       "full_name": "zughy-friends-minetest/arena_lib",
       "author": "zughy-friends-minetest",
       "avatar_url": "https://gitlab.com/uploads/-/system/project/avatar/17833551/arena_lib.png?v=1798216851",
@@ -375,7 +437,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/natural_habitat",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798106629",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798303913",
       "website": "",
       "repo_name": "Natural Habitat",
       "html_url": "https://gitlab.com/Mish7913/natural_habitat",
@@ -405,7 +467,7 @@
       "hosted_on": "Gitlab",
       "full_name": "Mish7913/craftoplus",
       "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798106629",
+      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798303913",
       "website": "",
       "repo_name": "CraftoPlus",
       "html_url": "https://gitlab.com/Mish7913/craftoplus",
@@ -430,36 +492,6 @@
       ],
       "image_raw": "https://gitlab.com/Mish7913/craftoplus/-/raw/main/screenshot.png",
       "has_stats": true
-    },
-    {
-      "hosted_on": "Gitlab",
-      "full_name": "Mish7913/m7a",
-      "author": "Mish7913",
-      "avatar_url": "https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798106629",
-      "website": "",
-      "repo_name": "m7a",
-      "html_url": "https://gitlab.com/Mish7913/m7a",
-      "https_clone_url": "https://gitlab.com/Mish7913/m7a.git",
-      "ssh_clone_url": "git@gitlab.com:Mish7913/m7a.git",
-      "issues_url": "https://gitlab.com/Mish7913/m7a/-/issues",
-      "open_issues": 0,
-      "stars": 0,
-      "forks": 0,
-      "zip_url": "https://gitlab.com/Mish7913/m7a/-/archive/main/m7a.zip",
-      "readme_url": "https://gitlab.com/Mish7913/m7a/-/raw/main/README.md",
-      "description": "API for Lianti Game",
-      "default_branch": "main",
-      "updated_at": "2026-11-24T09:19:41.890Z",
-      "license": {
-        "name": "Unknown"
-      },
-      "topics": [
-        "Luanti",
-        "api",
-        "lua"
-      ],
-      "image_raw": "https://gitlab.com/Mish7913/m7a/-/raw/main/screenshot.png",
-      "has_stats": false
     },
     {
       "hosted_on": "Gitlab",
@@ -564,35 +596,6 @@
       ],
       "image_raw": "https://raw.githubusercontent.com/Opons1/technic_many_machines/main/screenshot.png",
       "readme_url": "https://raw.githubusercontent.com/Opons1/technic_many_machines/main/README.md",
-      "has_stats": true
-    },
-    {
-      "hosted_on": "Github",
-      "full_name": "minetest-mods/technic",
-      "author": "minetest-mods",
-      "avatar_url": "https://avatars.githubusercontent.com/u/16545761?v=4",
-      "website": "https://content.luanti.org/packages/RealBadAngel/technic/",
-      "repo_name": "technic",
-      "html_url": "https://github.com/minetest-mods/technic",
-      "https_clone_url": "https://github.com/minetest-mods/technic.git",
-      "ssh_clone_url": "git@github.com:minetest-mods/technic.git",
-      "issues_url": "https://github.com/minetest-mods/technic/issues",
-      "open_issues": 63,
-      "stars": 154,
-      "forks": 156,
-      "zip_url": "https://github.com/minetest-mods/technic/archive/refs/heads/master/technic.zip",
-      "description": "Technic mod for Luanti/Minetest",
-      "default_branch": "master",
-      "updated_at": "2026-11-11T20:38:34Z",
-      "license": {
-        "name": "Other"
-      },
-      "topics": [
-        "luanti-mod",
-        "minetest-mod"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/minetest-mods/technic/master/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/minetest-mods/technic/master/README.md",
       "has_stats": true
     },
     {
@@ -1254,5 +1257,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-26T13:01:43Z"
+  "now": "2026-12-26T18:04:19Z"
 }
