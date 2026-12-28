@@ -797,6 +797,37 @@
     },
     {
       "hosted_on": "Github",
+      "full_name": "mt-mods/wrench",
+      "author": "mt-mods",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
+      "website": "",
+      "repo_name": "wrench",
+      "html_url": "https://github.com/mt-mods/wrench",
+      "https_clone_url": "https://github.com/mt-mods/wrench.git",
+      "ssh_clone_url": "git@github.com:mt-mods/wrench.git",
+      "issues_url": "https://github.com/mt-mods/wrench/issues",
+      "open_issues": 9,
+      "stars": 5,
+      "forks": 7,
+      "zip_url": "https://github.com/mt-mods/wrench/archive/refs/heads/master/wrench.zip",
+      "description": "The wrench tool allows you to pick up nodes with inventories or other metadata, such as chests, signs, drawers, machines, etc, and transport them intact to another location.",
+      "default_branch": "master",
+      "updated_at": "2026-11-01T09:06:02Z",
+      "license": {
+        "name": "Other"
+      },
+      "topics": [
+        "luanti",
+        "luanti-mod",
+        "minetest",
+        "minetest-mod"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/mt-mods/wrench/master/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/mt-mods/wrench/master/README.md",
+      "has_stats": true
+    },
+    {
+      "hosted_on": "Github",
       "full_name": "mt-mods/circuits",
       "author": "mt-mods",
       "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
@@ -1195,35 +1226,6 @@
     },
     {
       "hosted_on": "Github",
-      "full_name": "SmallJoker/colored_names",
-      "author": "SmallJoker",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1497498?v=4",
-      "website": "",
-      "repo_name": "colored_names",
-      "html_url": "https://github.com/SmallJoker/colored_names",
-      "https_clone_url": "https://github.com/SmallJoker/colored_names.git",
-      "ssh_clone_url": "git@github.com:SmallJoker/colored_names.git",
-      "issues_url": "https://github.com/SmallJoker/colored_names/issues",
-      "open_issues": 0,
-      "stars": 3,
-      "forks": 1,
-      "zip_url": "https://github.com/SmallJoker/colored_names/archive/refs/heads/master/colored_names.zip",
-      "description": "Luanti/Minetest CSM: Colorized nicknames and mention marker",
-      "default_branch": "master",
-      "updated_at": "2026-04-18T07:18:32Z",
-      "license": {
-        "name": "MIT License"
-      },
-      "topics": [
-        "luanti-mod",
-        "minetest-mod"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/SmallJoker/colored_names/master/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/SmallJoker/colored_names/master/README.md",
-      "has_stats": true
-    },
-    {
-      "hosted_on": "Github",
       "full_name": "minetest-mods/hopper",
       "author": "minetest-mods",
       "avatar_url": "https://avatars.githubusercontent.com/u/16545761?v=4",
@@ -1257,5 +1259,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-27T20:41:18Z"
+  "now": "2026-12-28T01:05:25Z"
 }
