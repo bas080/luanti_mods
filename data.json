@@ -2,6 +2,35 @@
   "items": [
     {
       "hosted_on": "Github",
+      "full_name": "mt-mods/moretrees",
+      "author": "mt-mods",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
+      "website": "",
+      "repo_name": "moretrees",
+      "html_url": "https://github.com/mt-mods/moretrees",
+      "https_clone_url": "https://github.com/mt-mods/moretrees.git",
+      "ssh_clone_url": "git@github.com:mt-mods/moretrees.git",
+      "issues_url": "https://github.com/mt-mods/moretrees/issues",
+      "open_issues": 8,
+      "stars": 10,
+      "forks": 16,
+      "zip_url": "https://github.com/mt-mods/moretrees/archive/refs/heads/master/moretrees.zip",
+      "description": "",
+      "default_branch": "master",
+      "updated_at": "2026-12-28T03:29:12Z",
+      "license": {
+        "name": "Other"
+      },
+      "topics": [
+        "luanti-mod",
+        "minetest-mod"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/mt-mods/moretrees/master/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/mt-mods/moretrees/master/README.md",
+      "has_stats": true
+    },
+    {
+      "hosted_on": "Github",
       "full_name": "limafresh/signlike_letters",
       "author": "limafresh",
       "avatar_url": "https://avatars.githubusercontent.com/u/173814432?v=4",
@@ -1103,35 +1132,6 @@
     },
     {
       "hosted_on": "Github",
-      "full_name": "mt-mods/moretrees",
-      "author": "mt-mods",
-      "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
-      "website": "",
-      "repo_name": "moretrees",
-      "html_url": "https://github.com/mt-mods/moretrees",
-      "https_clone_url": "https://github.com/mt-mods/moretrees.git",
-      "ssh_clone_url": "git@github.com:mt-mods/moretrees.git",
-      "issues_url": "https://github.com/mt-mods/moretrees/issues",
-      "open_issues": 8,
-      "stars": 9,
-      "forks": 16,
-      "zip_url": "https://github.com/mt-mods/moretrees/archive/refs/heads/master/moretrees.zip",
-      "description": "",
-      "default_branch": "master",
-      "updated_at": "2026-08-30T04:50:34Z",
-      "license": {
-        "name": "Other"
-      },
-      "topics": [
-        "luanti-mod",
-        "minetest-mod"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/mt-mods/moretrees/master/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/mt-mods/moretrees/master/README.md",
-      "has_stats": true
-    },
-    {
-      "hosted_on": "Github",
       "full_name": "mt-mods/ehlphabet",
       "author": "mt-mods",
       "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
@@ -1259,5 +1259,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-28T01:05:25Z"
+  "now": "2026-12-28T08:06:15Z"
 }
