@@ -11,6 +11,96 @@
   </image>
 
   <item>
+    <title>Block League (Gitlab)</title>
+    <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/block_league</link>
+    <guid>https://gitlab.com/zughy-friends-minetest/block_league</guid>
+    <author>zughy-friends-minetest</author>
+    <description><![CDATA[
+      <img src="https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1798645336" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>zughy-friends-minetest</strong><br>
+      S4 League inspired shooter minigame for Luanti<br>
+      License: Unknown<br>
+      <a href="https://gitlab.com/zughy-friends-minetest/block_league/-/archive/master/block_league.zip">Download ZIP</a><br>
+      <img src="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" width="150" height="150" />
+    <enclosure url="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" type="image/png" />
+    <pubDate>2026-12-30T15:42:16.709Z</pubDate>
+  </item>
+  <item>
+    <title>arena_lib (Gitlab)</title>
+    <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/arena_lib</link>
+    <guid>https://gitlab.com/zughy-friends-minetest/arena_lib</guid>
+    <author>zughy-friends-minetest</author>
+    <description><![CDATA[
+      <img src="https://gitlab.com/uploads/-/system/project/avatar/17833551/arena_lib.png?v=1798645333" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>zughy-friends-minetest</strong><br>
+      Luanti library working as a core manager for any minigame you have in mind<br>
+      License: Unknown<br>
+      <a href="https://gitlab.com/zughy-friends-minetest/arena_lib/-/archive/master/arena_lib.zip">Download ZIP</a><br>
+      <img src="https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png" width="150" height="150" />
+    <enclosure url="https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png" type="image/png" />
+    <pubDate>2026-12-30T15:42:13.239Z</pubDate>
+  </item>
+  <item>
+    <title>country_lib (Gitlab)</title>
+    <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/country_lib</link>
+    <guid>https://gitlab.com/zughy-friends-minetest/country_lib</guid>
+    <author>zughy-friends-minetest</author>
+    <description><![CDATA[
+      <img src="https://gitlab.com/uploads/-/system/project/avatar/65527519/countrylib4.png?v=1798645332" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>zughy-friends-minetest</strong><br>
+      small util library for Luanti, providing country localised names and flags<br>
+      License: Unknown<br>
+      <a href="https://gitlab.com/zughy-friends-minetest/country_lib/-/archive/main/country_lib.zip">Download ZIP</a><br>
+      <img src="https://gitlab.com/zughy-friends-minetest/country_lib/-/raw/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/country_lib/-/raw/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://gitlab.com/zughy-friends-minetest/country_lib/-/raw/main/screenshot.png" type="image/png" />
+    <pubDate>2026-12-30T15:42:12.538Z</pubDate>
+  </item>
+  <item>
+    <title>mod-no_register (Github)</title>
+    <link>https://bas080.github.io/luanti_mods/#n0nakamura/mod-no_register</link>
+    <guid>https://github.com/n0nakamura/mod-no_register</guid>
+    <author>n0nakamura</author>
+    <description><![CDATA[
+      <img src="https://avatars.githubusercontent.com/u/73575750?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>n0nakamura</strong><br>
+      Rejects Luanti players who do not already have an account in the authentication<br>
+      License: MIT License<br>
+      <a href="https://github.com/n0nakamura/mod-no_register/archive/refs/heads/main/mod-no_register.zip">Download ZIP</a><br>
+      <img src="https://raw.githubusercontent.com/n0nakamura/mod-no_register/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://raw.githubusercontent.com/n0nakamura/mod-no_register/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://raw.githubusercontent.com/n0nakamura/mod-no_register/main/screenshot.png" type="image/png" />
+    <pubDate>2026-12-30T13:43:23Z</pubDate>
+  </item>
+  <item>
+    <title>lua_queue_freeze (Github)</title>
+    <link>https://bas080.github.io/luanti_mods/#VoidFox0/lua_queue_freeze</link>
+    <guid>https://github.com/VoidFox0/lua_queue_freeze</guid>
+    <author>VoidFox0</author>
+    <description><![CDATA[
+      <img src="https://avatars.githubusercontent.com/u/375458563?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>VoidFox0</strong><br>
+      Freeze players in queue when Luanti server is full<br>
+      License: MIT License<br>
+      <a href="https://github.com/VoidFox0/lua_queue_freeze/archive/refs/heads/main/lua_queue_freeze.zip">Download ZIP</a><br>
+      <img src="https://raw.githubusercontent.com/VoidFox0/lua_queue_freeze/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://raw.githubusercontent.com/VoidFox0/lua_queue_freeze/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://raw.githubusercontent.com/VoidFox0/lua_queue_freeze/main/screenshot.png" type="image/png" />
+    <pubDate>2026-12-30T11:03:52Z</pubDate>
+  </item>
+  <item>
     <title>Hub (Gitlab)</title>
     <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/hub</link>
     <guid>https://gitlab.com/zughy-friends-minetest/hub</guid>
@@ -101,42 +191,6 @@
     <pubDate>2026-12-29T15:56:42.616Z</pubDate>
   </item>
   <item>
-    <title>Block League (Gitlab)</title>
-    <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/block_league</link>
-    <guid>https://gitlab.com/zughy-friends-minetest/block_league</guid>
-    <author>zughy-friends-minetest</author>
-    <description><![CDATA[
-      <img src="https://gitlab.com/uploads/-/system/project/avatar/22060250/bl_sword.png?v=1798558087" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>zughy-friends-minetest</strong><br>
-      S4 League inspired shooter minigame for Luanti<br>
-      License: Unknown<br>
-      <a href="https://gitlab.com/zughy-friends-minetest/block_league/-/archive/master/block_league.zip">Download ZIP</a><br>
-      <img src="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" width="150" height="150" />
-    <enclosure url="https://gitlab.com/zughy-friends-minetest/block_league/-/raw/master/screenshot.png" type="image/png" />
-    <pubDate>2026-12-29T15:22:26.064Z</pubDate>
-  </item>
-  <item>
-    <title>country_lib (Gitlab)</title>
-    <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/country_lib</link>
-    <guid>https://gitlab.com/zughy-friends-minetest/country_lib</guid>
-    <author>zughy-friends-minetest</author>
-    <description><![CDATA[
-      <img src="https://gitlab.com/uploads/-/system/project/avatar/65527519/countrylib4.png?v=1798557049" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>zughy-friends-minetest</strong><br>
-      small util library for Luanti, providing country localised names and flags<br>
-      License: Unknown<br>
-      <a href="https://gitlab.com/zughy-friends-minetest/country_lib/-/archive/main/country_lib.zip">Download ZIP</a><br>
-      <img src="https://gitlab.com/zughy-friends-minetest/country_lib/-/raw/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/country_lib/-/raw/main/screenshot.png" width="150" height="150" />
-    <enclosure url="https://gitlab.com/zughy-friends-minetest/country_lib/-/raw/main/screenshot.png" type="image/png" />
-    <pubDate>2026-12-29T15:10:49.751Z</pubDate>
-  </item>
-  <item>
     <title>Collectible skins (Gitlab)</title>
     <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/collectible-skins</link>
     <guid>https://gitlab.com/zughy-friends-minetest/collectible-skins</guid>
@@ -189,24 +243,6 @@
     <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/achievements_lib/-/raw/master/screenshot.png" width="150" height="150" />
     <enclosure url="https://gitlab.com/zughy-friends-minetest/achievements_lib/-/raw/master/screenshot.png" type="image/png" />
     <pubDate>2026-12-29T14:52:39.213Z</pubDate>
-  </item>
-  <item>
-    <title>arena_lib (Gitlab)</title>
-    <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/arena_lib</link>
-    <guid>https://gitlab.com/zughy-friends-minetest/arena_lib</guid>
-    <author>zughy-friends-minetest</author>
-    <description><![CDATA[
-      <img src="https://gitlab.com/uploads/-/system/project/avatar/17833551/arena_lib.png?v=1798555518" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>zughy-friends-minetest</strong><br>
-      Luanti library working as a core manager for any minigame you have in mind<br>
-      License: Unknown<br>
-      <a href="https://gitlab.com/zughy-friends-minetest/arena_lib/-/archive/master/arena_lib.zip">Download ZIP</a><br>
-      <img src="https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png" width="150" height="150" />
-    <enclosure url="https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png" type="image/png" />
-    <pubDate>2026-12-29T14:34:57.792Z</pubDate>
   </item>
   <item>
     <title>moretrees (Github)</title>
@@ -461,24 +497,6 @@
     <pubDate>2026-11-22T08:41:57.328Z</pubDate>
   </item>
   <item>
-    <title>GoreBox-URL-API (Github)</title>
-    <link>https://bas080.github.io/luanti_mods/#GapABB/GoreBox-URL-API</link>
-    <guid>https://github.com/GapABB/GoreBox-URL-API</guid>
-    <author>GapABB</author>
-    <description><![CDATA[
-      <img src="https://avatars.githubusercontent.com/u/335162409?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>GapABB</strong><br>
-      URL API - библиотека которая может открывать любые ссылки через команду !open !url !link (С маленькой буквы.) и без http:&#x2F;&#x2F; https:&#x2F;&#x2F; в начале. Форк: MPMod.<br>
-      License: GNU General Public License v3.0<br>
-      <a href="https://github.com/GapABB/GoreBox-URL-API/archive/refs/heads/URL-API/GoreBox-URL-API.zip">Download ZIP</a><br>
-      <img src="https://raw.githubusercontent.com/GapABB/GoreBox-URL-API/URL-API/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://raw.githubusercontent.com/GapABB/GoreBox-URL-API/URL-API/screenshot.png" width="150" height="150" />
-    <enclosure url="https://raw.githubusercontent.com/GapABB/GoreBox-URL-API/URL-API/screenshot.png" type="image/png" />
-    <pubDate>2026-11-18T18:38:26Z</pubDate>
-  </item>
-  <item>
     <title>technic_many_machines (Github)</title>
     <link>https://bas080.github.io/luanti_mods/#Opons1/technic_many_machines</link>
     <guid>https://github.com/Opons1/technic_many_machines</guid>
@@ -693,24 +711,6 @@
     <media:thumbnail url="https://raw.githubusercontent.com/SmallJoker/exchange_shop/master/screenshot.png" width="150" height="150" />
     <enclosure url="https://raw.githubusercontent.com/SmallJoker/exchange_shop/master/screenshot.png" type="image/png" />
     <pubDate>2026-08-16T16:12:16Z</pubDate>
-  </item>
-  <item>
-    <title>facade (Github)</title>
-    <link>https://bas080.github.io/luanti_mods/#minetest-mods/facade</link>
-    <guid>https://github.com/minetest-mods/facade</guid>
-    <author>minetest-mods</author>
-    <description><![CDATA[
-      <img src="https://avatars.githubusercontent.com/u/16545761?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>minetest-mods</strong><br>
-      Adds decorative clay and stone-type nodes to Minetest Game.<br>
-      License: Other<br>
-      <a href="https://github.com/minetest-mods/facade/archive/refs/heads/master/facade.zip">Download ZIP</a><br>
-      <img src="https://raw.githubusercontent.com/minetest-mods/facade/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://raw.githubusercontent.com/minetest-mods/facade/master/screenshot.png" width="150" height="150" />
-    <enclosure url="https://raw.githubusercontent.com/minetest-mods/facade/master/screenshot.png" type="image/png" />
-    <pubDate>2026-06-14T11:26:03Z</pubDate>
   </item>
   <item>
     <title>hopper (Github)</title>
