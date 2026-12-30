@@ -844,43 +844,6 @@
     },
     {
       "hosted_on": "Github",
-      "full_name": "hkzorman/anpc",
-      "author": "hkzorman",
-      "avatar_url": "https://avatars.githubusercontent.com/u/24514440?v=4",
-      "website": "",
-      "repo_name": "anpc",
-      "html_url": "https://github.com/hkzorman/anpc",
-      "https_clone_url": "https://github.com/hkzorman/anpc.git",
-      "ssh_clone_url": "git@github.com:hkzorman/anpc.git",
-      "issues_url": "https://github.com/hkzorman/anpc/issues",
-      "open_issues": 0,
-      "stars": 1,
-      "forks": 0,
-      "zip_url": "https://github.com/hkzorman/anpc/archive/refs/heads/main/anpc.zip",
-      "description": "The Luanti (formerly Minetest) mod API for smart, advanced NPCs!",
-      "default_branch": "main",
-      "updated_at": "2026-11-11T18:09:38Z",
-      "license": {
-        "name": "GNU General Public License v3.0"
-      },
-      "topics": [
-        "api",
-        "luanti",
-        "luanti-mod",
-        "luanti-modding",
-        "luanti-related",
-        "minetest",
-        "minetest-mod",
-        "minetest-mods",
-        "mods",
-        "npcs"
-      ],
-      "image_raw": "https://raw.githubusercontent.com/hkzorman/anpc/main/screenshot.png",
-      "readme_url": "https://raw.githubusercontent.com/hkzorman/anpc/main/README.md",
-      "has_stats": true
-    },
-    {
-      "hosted_on": "Github",
       "full_name": "mt-mods/digistuff",
       "author": "mt-mods",
       "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
@@ -1101,6 +1064,40 @@
     },
     {
       "hosted_on": "Github",
+      "full_name": "limafresh/paving_slabs",
+      "author": "limafresh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/173814432?v=4",
+      "website": "https://content.luanti.org/packages/limafresh/paving_slabs/",
+      "repo_name": "paving_slabs",
+      "html_url": "https://github.com/limafresh/paving_slabs",
+      "https_clone_url": "https://github.com/limafresh/paving_slabs.git",
+      "ssh_clone_url": "git@github.com:limafresh/paving_slabs.git",
+      "issues_url": "https://github.com/limafresh/paving_slabs/issues",
+      "open_issues": 0,
+      "stars": 1,
+      "forks": 1,
+      "zip_url": "https://github.com/limafresh/paving_slabs/archive/refs/heads/main/paving_slabs.zip",
+      "description": "Paving slabs nodes for Luanti",
+      "default_branch": "main",
+      "updated_at": "2026-10-07T05:29:26Z",
+      "license": {
+        "name": "The Unlicense"
+      },
+      "topics": [
+        "lua-mod",
+        "lua-modding",
+        "luanti",
+        "luanti-mod",
+        "luanti-modding",
+        "minetest",
+        "minetest-mod"
+      ],
+      "image_raw": "https://raw.githubusercontent.com/limafresh/paving_slabs/main/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/limafresh/paving_slabs/main/README.md",
+      "has_stats": true
+    },
+    {
+      "hosted_on": "Github",
       "full_name": "mt-mods/spacecannon",
       "author": "mt-mods",
       "avatar_url": "https://avatars.githubusercontent.com/u/58391373?v=4",
@@ -1259,5 +1256,5 @@
       "has_stats": true
     }
   ],
-  "now": "2026-12-29T18:50:32Z"
+  "now": "2026-12-30T00:37:28Z"
 }

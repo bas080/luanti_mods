@@ -497,24 +497,6 @@
     <pubDate>2026-11-11T23:33:24Z</pubDate>
   </item>
   <item>
-    <title>anpc (Github)</title>
-    <link>https://bas080.github.io/luanti_mods/#hkzorman/anpc</link>
-    <guid>https://github.com/hkzorman/anpc</guid>
-    <author>hkzorman</author>
-    <description><![CDATA[
-      <img src="https://avatars.githubusercontent.com/u/24514440?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>hkzorman</strong><br>
-      The Luanti (formerly Minetest) mod API for smart, advanced NPCs!<br>
-      License: GNU General Public License v3.0<br>
-      <a href="https://github.com/hkzorman/anpc/archive/refs/heads/main/anpc.zip">Download ZIP</a><br>
-      <img src="https://raw.githubusercontent.com/hkzorman/anpc/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://raw.githubusercontent.com/hkzorman/anpc/main/screenshot.png" width="150" height="150" />
-    <enclosure url="https://raw.githubusercontent.com/hkzorman/anpc/main/screenshot.png" type="image/png" />
-    <pubDate>2026-11-11T18:09:38Z</pubDate>
-  </item>
-  <item>
     <title>digistuff (Github)</title>
     <link>https://bas080.github.io/luanti_mods/#mt-mods/digistuff</link>
     <guid>https://github.com/mt-mods/digistuff</guid>
@@ -639,6 +621,24 @@
     <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/soothing-32/-/raw/master/screenshot.png" width="150" height="150" />
     <enclosure url="https://gitlab.com/zughy-friends-minetest/soothing-32/-/raw/master/screenshot.png" type="image/png" />
     <pubDate>2026-10-11T11:45:19.482Z</pubDate>
+  </item>
+  <item>
+    <title>paving_slabs (Github)</title>
+    <link>https://bas080.github.io/luanti_mods/#limafresh/paving_slabs</link>
+    <guid>https://github.com/limafresh/paving_slabs</guid>
+    <author>limafresh</author>
+    <description><![CDATA[
+      <img src="https://avatars.githubusercontent.com/u/173814432?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>limafresh</strong><br>
+      Paving slabs nodes for Luanti<br>
+      License: The Unlicense<br>
+      <a href="https://github.com/limafresh/paving_slabs/archive/refs/heads/main/paving_slabs.zip">Download ZIP</a><br>
+      <img src="https://raw.githubusercontent.com/limafresh/paving_slabs/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://raw.githubusercontent.com/limafresh/paving_slabs/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://raw.githubusercontent.com/limafresh/paving_slabs/main/screenshot.png" type="image/png" />
+    <pubDate>2026-10-07T05:29:26Z</pubDate>
   </item>
   <item>
     <title>spacecannon (Github)</title>
