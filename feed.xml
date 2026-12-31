@@ -11,12 +11,66 @@
   </image>
 
   <item>
+    <title>CraftoPlus (Gitlab)</title>
+    <link>https://bas080.github.io/luanti_mods/#Mish7913/craftoplus</link>
+    <guid>https://gitlab.com/Mish7913/craftoplus</guid>
+    <author>Mish7913</author>
+    <description><![CDATA[
+      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798730953" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>Mish7913</strong><br>
+      Mod for Luanti games.<br>
+      License: Unknown<br>
+      <a href="https://gitlab.com/Mish7913/craftoplus/-/archive/main/craftoplus.zip">Download ZIP</a><br>
+      <img src="https://gitlab.com/Mish7913/craftoplus/-/raw/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://gitlab.com/Mish7913/craftoplus/-/raw/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://gitlab.com/Mish7913/craftoplus/-/raw/main/screenshot.png" type="image/png" />
+    <pubDate>2026-12-31T17:27:06.312Z</pubDate>
+  </item>
+  <item>
+    <title>Natural Habitat (Gitlab)</title>
+    <link>https://bas080.github.io/luanti_mods/#Mish7913/natural_habitat</link>
+    <guid>https://gitlab.com/Mish7913/natural_habitat</guid>
+    <author>Mish7913</author>
+    <description><![CDATA[
+      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798730953" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>Mish7913</strong><br>
+      Mod for &quot;Minetest Game&quot; and &quot;MineClonia&quot;.<br>
+      License: Unknown<br>
+      <a href="https://gitlab.com/Mish7913/natural_habitat/-/archive/main/natural_habitat.zip">Download ZIP</a><br>
+      <img src="https://gitlab.com/Mish7913/natural_habitat/-/raw/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://gitlab.com/Mish7913/natural_habitat/-/raw/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://gitlab.com/Mish7913/natural_habitat/-/raw/main/screenshot.png" type="image/png" />
+    <pubDate>2026-12-31T15:54:52.041Z</pubDate>
+  </item>
+  <item>
+    <title>m7a (Gitlab)</title>
+    <link>https://bas080.github.io/luanti_mods/#Mish7913/m7a</link>
+    <guid>https://gitlab.com/Mish7913/m7a</guid>
+    <author>Mish7913</author>
+    <description><![CDATA[
+      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798730953" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>Mish7913</strong><br>
+      API for Fast Work<br>
+      License: Unknown<br>
+      <a href="https://gitlab.com/Mish7913/m7a/-/archive/main/m7a.zip">Download ZIP</a><br>
+      <img src="https://gitlab.com/Mish7913/m7a/-/raw/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://gitlab.com/Mish7913/m7a/-/raw/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://gitlab.com/Mish7913/m7a/-/raw/main/screenshot.png" type="image/png" />
+    <pubDate>2026-12-31T15:43:41.663Z</pubDate>
+  </item>
+  <item>
     <title>arena_lib (Gitlab)</title>
     <link>https://bas080.github.io/luanti_mods/#zughy-friends-minetest/arena_lib</link>
     <guid>https://gitlab.com/zughy-friends-minetest/arena_lib</guid>
     <author>zughy-friends-minetest</author>
     <description><![CDATA[
-      <img src="https://gitlab.com/uploads/-/system/project/avatar/17833551/arena_lib.png?v=1798671437" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <img src="https://gitlab.com/uploads/-/system/project/avatar/17833551/arena_lib.png?v=1798731034" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
       <strong>zughy-friends-minetest</strong><br>
       Luanti library working as a core manager for any minigame you have in mind<br>
       License: Unknown<br>
@@ -26,7 +80,25 @@
 
     <media:thumbnail url="https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png" width="150" height="150" />
     <enclosure url="https://gitlab.com/zughy-friends-minetest/arena_lib/-/raw/master/screenshot.png" type="image/png" />
-    <pubDate>2026-12-30T22:44:19.810Z</pubDate>
+    <pubDate>2026-12-31T15:30:34.427Z</pubDate>
+  </item>
+  <item>
+    <title>Tempest (Github)</title>
+    <link>https://bas080.github.io/luanti_mods/#HvKOkla/Tempest</link>
+    <guid>https://github.com/HvKOkla/Tempest</guid>
+    <author>HvKOkla</author>
+    <description><![CDATA[
+      <img src="https://avatars.githubusercontent.com/u/292593058?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>HvKOkla</strong><br>
+      Modular game-mode framework for Luanti — starting with Battle Royale, built to grow (WIP)<br>
+      License: GNU Lesser General Public License v2.1<br>
+      <a href="https://github.com/HvKOkla/Tempest/archive/refs/heads/main/Tempest.zip">Download ZIP</a><br>
+      <img src="https://raw.githubusercontent.com/HvKOkla/Tempest/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+    ]]></description>
+
+    <media:thumbnail url="https://raw.githubusercontent.com/HvKOkla/Tempest/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://raw.githubusercontent.com/HvKOkla/Tempest/main/screenshot.png" type="image/png" />
+    <pubDate>2026-12-31T14:56:47Z</pubDate>
   </item>
   <item>
     <title>weapons_lib (Gitlab)</title>
@@ -281,24 +353,6 @@
     <pubDate>2026-12-26T19:21:33Z</pubDate>
   </item>
   <item>
-    <title>m7a (Gitlab)</title>
-    <link>https://bas080.github.io/luanti_mods/#Mish7913/m7a</link>
-    <guid>https://gitlab.com/Mish7913/m7a</guid>
-    <author>Mish7913</author>
-    <description><![CDATA[
-      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798564915" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>Mish7913</strong><br>
-      API for Fast Work<br>
-      License: Unknown<br>
-      <a href="https://gitlab.com/Mish7913/m7a/-/archive/main/m7a.zip">Download ZIP</a><br>
-      <img src="https://gitlab.com/Mish7913/m7a/-/raw/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://gitlab.com/Mish7913/m7a/-/raw/main/screenshot.png" width="150" height="150" />
-    <enclosure url="https://gitlab.com/Mish7913/m7a/-/raw/main/screenshot.png" type="image/png" />
-    <pubDate>2026-12-26T17:04:54.922Z</pubDate>
-  </item>
-  <item>
     <title>armor_hud (Github)</title>
     <link>https://bas080.github.io/luanti_mods/#nerd-cat/armor_hud</link>
     <guid>https://github.com/nerd-cat/armor_hud</guid>
@@ -443,42 +497,6 @@
     <pubDate>2026-12-13T20:02:39.180Z</pubDate>
   </item>
   <item>
-    <title>Natural Habitat (Gitlab)</title>
-    <link>https://bas080.github.io/luanti_mods/#Mish7913/natural_habitat</link>
-    <guid>https://gitlab.com/Mish7913/natural_habitat</guid>
-    <author>Mish7913</author>
-    <description><![CDATA[
-      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798564915" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>Mish7913</strong><br>
-      Mod for &quot;Minetest Game&quot; and &quot;MineClonia&quot;.<br>
-      License: Unknown<br>
-      <a href="https://gitlab.com/Mish7913/natural_habitat/-/archive/main/natural_habitat.zip">Download ZIP</a><br>
-      <img src="https://gitlab.com/Mish7913/natural_habitat/-/raw/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://gitlab.com/Mish7913/natural_habitat/-/raw/main/screenshot.png" width="150" height="150" />
-    <enclosure url="https://gitlab.com/Mish7913/natural_habitat/-/raw/main/screenshot.png" type="image/png" />
-    <pubDate>2026-11-24T09:45:14.239Z</pubDate>
-  </item>
-  <item>
-    <title>CraftoPlus (Gitlab)</title>
-    <link>https://bas080.github.io/luanti_mods/#Mish7913/craftoplus</link>
-    <guid>https://gitlab.com/Mish7913/craftoplus</guid>
-    <author>Mish7913</author>
-    <description><![CDATA[
-      <img src="https://gitlab.com//uploads/-/system/user/avatar/5180155/avatar.png?v=1798564915" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>Mish7913</strong><br>
-      Mod for Luanti games.<br>
-      License: Unknown<br>
-      <a href="https://gitlab.com/Mish7913/craftoplus/-/archive/main/craftoplus.zip">Download ZIP</a><br>
-      <img src="https://gitlab.com/Mish7913/craftoplus/-/raw/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://gitlab.com/Mish7913/craftoplus/-/raw/main/screenshot.png" width="150" height="150" />
-    <enclosure url="https://gitlab.com/Mish7913/craftoplus/-/raw/main/screenshot.png" type="image/png" />
-    <pubDate>2026-11-24T09:24:25.236Z</pubDate>
-  </item>
-  <item>
     <title>Warp Portal (Gitlab)</title>
     <link>https://bas080.github.io/luanti_mods/#Mish7913/warp-portal</link>
     <guid>https://gitlab.com/Mish7913/warp-portal</guid>
@@ -531,24 +549,6 @@
     <media:thumbnail url="https://raw.githubusercontent.com/mt-mods/digistuff/master/screenshot.png" width="150" height="150" />
     <enclosure url="https://raw.githubusercontent.com/mt-mods/digistuff/master/screenshot.png" type="image/png" />
     <pubDate>2026-11-11T00:21:20Z</pubDate>
-  </item>
-  <item>
-    <title>homedecor_modpack (Github)</title>
-    <link>https://bas080.github.io/luanti_mods/#mt-mods/homedecor_modpack</link>
-    <guid>https://github.com/mt-mods/homedecor_modpack</guid>
-    <author>mt-mods</author>
-    <description><![CDATA[
-      <img src="https://avatars.githubusercontent.com/u/58391373?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>mt-mods</strong><br>
-      A fairly feature-filled home decor modpack that is game agnostic.<br>
-      License: Other<br>
-      <a href="https://github.com/mt-mods/homedecor_modpack/archive/refs/heads/master/homedecor_modpack.zip">Download ZIP</a><br>
-      <img src="https://raw.githubusercontent.com/mt-mods/homedecor_modpack/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
-    ]]></description>
-
-    <media:thumbnail url="https://raw.githubusercontent.com/mt-mods/homedecor_modpack/master/screenshot.png" width="150" height="150" />
-    <enclosure url="https://raw.githubusercontent.com/mt-mods/homedecor_modpack/master/screenshot.png" type="image/png" />
-    <pubDate>2026-11-10T14:41:39Z</pubDate>
   </item>
   <item>
     <title>areas_helper_tools (Gitlab)</title>
@@ -659,22 +659,22 @@
     <pubDate>2026-10-07T05:29:26Z</pubDate>
   </item>
   <item>
-    <title>spacecannon (Github)</title>
-    <link>https://bas080.github.io/luanti_mods/#mt-mods/spacecannon</link>
-    <guid>https://github.com/mt-mods/spacecannon</guid>
-    <author>mt-mods</author>
+    <title>toolranks (Github)</title>
+    <link>https://bas080.github.io/luanti_mods/#Sheriff-Unit-3/toolranks</link>
+    <guid>https://github.com/Sheriff-Unit-3/toolranks</guid>
+    <author>Sheriff-Unit-3</author>
     <description><![CDATA[
-      <img src="https://avatars.githubusercontent.com/u/58391373?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
-      <strong>mt-mods</strong><br>
-      Adds five scifi&#x2F;space cannons with various projectile-speeds and explosion-strengths.<br>
+      <img src="https://avatars.githubusercontent.com/u/210896603?v=4" alt="Author avatar" width="32" height="32" style="vertical-align:middle;margin-right:5px;" />
+      <strong>Sheriff-Unit-3</strong><br>
+      (Mirror) A tool rank mod for the voxel game engine luanti<br>
       License: Other<br>
-      <a href="https://github.com/mt-mods/spacecannon/archive/refs/heads/master/spacecannon.zip">Download ZIP</a><br>
-      <img src="https://raw.githubusercontent.com/mt-mods/spacecannon/master/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
+      <a href="https://github.com/Sheriff-Unit-3/toolranks/archive/refs/heads/main/toolranks.zip">Download ZIP</a><br>
+      <img src="https://raw.githubusercontent.com/Sheriff-Unit-3/toolranks/main/screenshot.png" alt="Mod screenshot" style="max-width:100%;margin-top:5px;" />
     ]]></description>
 
-    <media:thumbnail url="https://raw.githubusercontent.com/mt-mods/spacecannon/master/screenshot.png" width="150" height="150" />
-    <enclosure url="https://raw.githubusercontent.com/mt-mods/spacecannon/master/screenshot.png" type="image/png" />
-    <pubDate>2026-09-04T13:14:11Z</pubDate>
+    <media:thumbnail url="https://raw.githubusercontent.com/Sheriff-Unit-3/toolranks/main/screenshot.png" width="150" height="150" />
+    <enclosure url="https://raw.githubusercontent.com/Sheriff-Unit-3/toolranks/main/screenshot.png" type="image/png" />
+    <pubDate>2026-08-27T23:31:33Z</pubDate>
   </item>
   <item>
     <title>ehlphabet (Github)</title>
